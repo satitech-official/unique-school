@@ -3,7 +3,7 @@ import {useEffect,useMemo,useState} from "react";
 import {translateSchoolText} from "./SchoolTranslator";
 const categories=[
  {id:"general",name:"General",icon:"fa-school",summary:"Discover Unique School",items:[
- ["Where is Unique Higher Secondary Public School located?","The school is located near Kirad Mangal Bhawan, Sadar, Betul, Madhya Pradesh."],
+ ["Where is Unique Higher Secondary School located?","The school is located near Kirad Mangal Bhawan, Sadar, Betul, Madhya Pradesh."],
  ["How can we contact the school office?","Call +91 94520 03222 or use the official enquiry options on the Contact page."],
  ["Can parents visit the school?","Yes, you may request a campus visit. Please confirm the appointment with the school office before travelling."],
  ["Where can we find verified announcements?","Check the News, Events and Notices pages, and contact the school for the latest approved information."]]},

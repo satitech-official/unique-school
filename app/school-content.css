@@ -1,0 +1,10 @@
+.video-hero .school-hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.school-details { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) 0; }
+.school-details h2 { margin: 0 0 1rem; font-size: clamp(1.8rem, 4vw, 3rem); }
+.school-details-grid, .school-facts, .school-video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.school-details-grid article, .school-facts div { background: #fff; color: #142640; border: 1px solid #e0e5ec; border-radius: .75rem; padding: 1.25rem; }
+.school-details-grid h3, .school-facts dt { font-weight: 700; margin: 0 0 .5rem; }
+.school-details-grid p, .school-facts dd { margin: 0; }
+.school-video { max-width: 720px; margin: 0; }
+.school-video video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #101c31; border-radius: .75rem; }
+.school-video figcaption { padding-top: .6rem; font-weight: 600; }
