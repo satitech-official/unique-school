@@ -36,6 +36,15 @@ const photos: Photo[] = [
   { id: "classroom-written-work", title: "Written assignments", category: "Classroom", image: "/school-media/campus/classroom-written-work.webp", note: "Students working on written assignments", aspect: "normal" },
   { id: "classroom-desk-work", title: "Desk work", category: "Classroom", image: "/school-media/campus/classroom-desk-work.webp", note: "Students completing classroom work", aspect: "normal" },
   { id: "classroom-wide", title: "Classroom in session", category: "Classroom", image: "/school-media/campus/classroom-wide.webp", note: "Wide view of students working in class", aspect: "normal" },
+  { id: "campus-group", title: "Group photo on campus", category: "Student Life", image: "/school-media/student-life/campus-group.webp", note: "Wide group photo with classrooms in the background", aspect: "normal" },
+  { id: "courtyard-activity", title: "Courtyard activity", category: "Student Life", image: "/school-media/student-life/courtyard-activity.webp", note: "Students making a coordinated pose in the courtyard", aspect: "normal" },
+  { id: "classroom-seated-work", title: "Classroom exercises", category: "Classroom", image: "/school-media/campus/classroom-seated-work.webp", note: "Students writing at shared desks", aspect: "normal" },
+  { id: "courtyard-lineup", title: "Courtyard lineup", category: "Student Life", image: "/school-media/student-life/courtyard-lineup.webp", note: "Courtyard lineup at Unique School", aspect: "normal" },
+  { id: "wide-courtyard-portrait", title: "Wide courtyard portrait", category: "Student Life", image: "/school-media/student-life/wide-courtyard-portrait.webp", note: "Wide courtyard portrait at Unique School", aspect: "normal" },
+  { id: "campus-walk", title: "Campus walk", category: "Student Life", image: "/school-media/student-life/campus-walk.webp", note: "Campus walk at Unique School", aspect: "normal" },
+  { id: "group-portrait-vertical", title: "Campus group portrait", category: "Student Life", image: "/school-media/student-life/group-portrait-vertical.webp", note: "Campus group portrait at Unique School", aspect: "tall" },
+  { id: "courtyard-friends-portrait", title: "Friends in the courtyard", category: "Student Life", image: "/school-media/student-life/courtyard-friends-portrait.webp", note: "Friends in the courtyard at Unique School", aspect: "tall" },
+  { id: "student-book-portrait", title: "Students with textbooks", category: "Student Life", image: "/school-media/student-life/student-book-portrait.webp", note: "Students with textbooks at Unique School", aspect: "normal" },
 ];
 const filters = ["All", "Student Life", "Classroom", "Campus", "Facilities", "Leadership"];
 function GalleryPhoto({ id, alt, priority = false }: { id: string; alt: string; priority?: boolean }) {
