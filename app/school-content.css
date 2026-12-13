@@ -193,3 +193,51 @@
     flex-basis: 62px;
   }
 }
+
+.ul-activity-showcase {
+  background: #10262c;
+  color: #faf6ea;
+  border-radius: 1rem;
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+  margin-block: clamp(2rem, 5vw, 5rem);
+}
+.ul-activity-heading {
+  border-bottom: 1px solid rgba(225, 192, 112, .38);
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+.ul-activity-heading h2 {
+  color: inherit;
+  font-size: clamp(2rem, 4.5vw, 3.75rem);
+  margin: 0 0 .45rem;
+}
+.ul-activity-heading p {
+  color: #dedfd3;
+  margin: 0;
+}
+.ul-activity-videos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.9rem, 2.2vw, 1.6rem);
+}
+.ul-activity-videos .school-video {
+  min-width: 0;
+  max-width: none;
+  overflow: hidden;
+  border: 1px solid rgba(225, 192, 112, .38);
+  border-radius: .75rem;
+  background: #19353c;
+}
+.ul-activity-videos .school-video video {
+  aspect-ratio: 4 / 3;
+  border-radius: 0;
+}
+.ul-activity-videos .school-video figcaption {
+  padding: .85rem 1rem;
+  color: #faf6ea;
+}
+@media (max-width: 760px) {
+  .ul-activity-videos {
+    grid-template-columns: 1fr;
+  }
+}

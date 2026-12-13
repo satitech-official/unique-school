@@ -11,7 +11,17 @@ export default function StudentLifeExperience(){const [active,setActive]=useStat
 <section id="ul-day" className="ul-day"><div className="ul-shell"><p className="ul-kicker">SCHOOL DAY</p><h2>A day full of possibility.</h2><p className="ul-muted">Illustrative daily flow; actual school timetable is confirmed by administration.</p><div className="ul-steps">{schedule.map(s=><article key={s[0]}><b>{s[0]}</b><h3>{s[1]}</h3></article>)}</div></div></section>
 <section className="ul-shell ul-moments"><div className="ul-heading"><div><p className="ul-kicker">LIFE BEYOND BOOKS</p><h2>Many ways to shine.</h2></div><p>Activities below represent opportunities to ask the school about, not a verified activity schedule.</p></div><div className="ul-moment-grid">{moments.map((m,i)=><article key={m[0]}><div className="ul-moment-photo"><img src={momentPhotos[i]} alt={m[0] === "Learning Together" ? "Unique School students with books in the school courtyard" : "Student life at Unique School"} loading="lazy"/></div><div className="ul-moment-copy"><span>0{i+1}</span><h3>{m[0]}</h3><p>{m[1]}</p></div></article>)}</div></section>
 <section className="ul-spotlight"><div className="ul-shell ul-spotlight-grid"><div className="ul-spotlight-photo"><img src="/school-media/student-life/courtyard-portrait.webp" loading="lazy" alt="Students together in the school courtyard"/></div><div><p className="ul-kicker">CLUBS & LEADERSHIP</p><h2>Confidence grows through participation.</h2><p>Ask the school about available clubs, student leadership opportunities, cultural programmes and community activities.</p><a href="/contact">Enquire about activities <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></div></section>
-<section className="school-details"><h2>Student activities</h2><SchoolVideo id="cultural-presentation" /></section>
+<section className="ul-shell ul-activity-showcase" id="student-activities" aria-labelledby="student-activities-title">
+  <div className="ul-activity-heading">
+    <h2 id="student-activities-title">Student activities</h2>
+    <p>See students perform, play and present at Unique School.</p>
+  </div>
+  <div className="ul-activity-videos">
+    <SchoolVideo id="cultural-presentation" />
+    <SchoolVideo id="group-activity" />
+    <SchoolVideo id="student-presentation" />
+  </div>
+</section>
 <section className="ul-shell ul-creativity"><p className="ul-kicker">MORE TO EXPLORE</p><h2>Expression matters.</h2><div className="ul-creative-grid">{[["Creative corner","Artwork, poetry and student projects."],["Educational visits","Exploring learning beyond classroom walls."],["Wellbeing","Positive habits, safety and emotional wellbeing."],["Events & achievements","Celebrating school-approved student milestones."]].map((m,i)=><article key={m[0]}><b>0{i+1}</b><h3>{m[0]}</h3><p>{m[1]}</p></article>)}</div></section>
 <section className="ul-stories"><div className="ul-shell ul-story-grid"><div><p className="ul-kicker">THE STUDENT EXPERIENCE</p><h2>Little moments, lasting impact.</h2><div className="ul-story-tabs">{stories.map((x,i)=><button type="button" key={i} className={active===i?"active":""} onClick={()=>setActive(i)} aria-pressed={active===i}>{x[0]}</button>)}</div></div><article aria-live="polite"><h3>{stories[active][0]}</h3><p>{stories[active][1]}</p><small>Editorial illustration, not a quoted student testimonial.</small></article></div></section>
 <section className="ul-shell ul-gallery"><h2>Student Life photos</h2><p><a href="/gallery#ug-gallery-content">Browse the school gallery</a> and choose Student Life.</p></section>
