@@ -184,7 +184,7 @@ Object.assign(schoolHindi,{
 "04 / CLUBS & LEADERSHIP":"04 / क्लब और नेतृत्व","Confidence grows through participation.":"भागीदारी से आत्मविश्वास बढ़ता है।",
 "Enquire about activities":"गतिविधियों की जानकारी लें","05 / MORE TO EXPLORE":"05 / और भी जानें",
 "Expression matters.":"अपनी बात कहना महत्वपूर्ण है।","06 / THE STUDENT EXPERIENCE":"06 / विद्यार्थियों का अनुभव",
-"Little moments, lasting impact.":"छोटे पल, गहरा प्रभाव।","Editorial illustration, not a quoted student testimonial.":"यह उदाहरणात्मक सामग्री है, किसी छात्र का वास्तविक कथन नहीं।",
+"Little moments, lasting impact.":"छोटे पल, गहरा प्रभाव।",
 "07 / LIFE IN PICTURES":"07 / तस्वीरों में विद्यालय जीवन","A glimpse of school life.":"विद्यालय जीवन की एक झलक।",
 "These are illustrative stock photos, not photographs of Unique School students or campus.":"ये उदाहरणात्मक तस्वीरें हैं, यूनिक स्कूल के विद्यार्थियों या परिसर की वास्तविक तस्वीरें नहीं।",
 "08 / SCHOOL EVENTS":"08 / विद्यालय के कार्यक्रम","Celebrate every milestone.":"हर उपलब्धि का उत्सव मनाएँ।",
