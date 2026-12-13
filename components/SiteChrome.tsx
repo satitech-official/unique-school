@@ -2,7 +2,7 @@
 import { ReactNode, useEffect, useState } from "react";
 import { useSchoolTranslator } from "./SchoolTranslator";
 
-export const nav=[['Home','/'],['About','/about'],['Academics','/academics'],['Faculty','/faculty'],['Admissions','/admission'],['Student Life','/student-life'],['Sports','/sports'],['Facilities','/facilities'],['Gallery','/gallery'],['FAQ','/faq'],['Dashboard','/dashboard'],['Contact','/contact']];
+export const nav=[['Home','/'],['About','/about'],['Academics','/academics'],['Faculty','/faculty'],['Admissions','/admission'],['Student Life','/student-life'],['Sports','/sports'],['Facilities','/facilities'],['Gallery','/gallery'],['FAQ','/faq'],['Contact','/contact']];
 
 export function SiteChrome({children,active="Home"}:{children:ReactNode;active?:string}){
  const[hi,setHi]=useState(false),[languageReady,setLanguageReady]=useState(false),[menu,setMenu]=useState(false),[scrolled,setScrolled]=useState(false),[progress,setProgress]=useState(0);
