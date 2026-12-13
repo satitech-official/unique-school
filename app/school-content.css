@@ -241,3 +241,10 @@
     grid-template-columns: 1fr;
   }
 }
+
+.adm-learning-background {
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(255, 255, 255, .65), transparent 55%),
+    radial-gradient(ellipse at 96% 100%, rgba(202, 168, 99, .25), transparent 55%),
+    linear-gradient(118deg, #e1eee8, #f4eddc);
+}
