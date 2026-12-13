@@ -1,5 +1,5 @@
 import SchoolLeadership from "./SchoolLeadership";
-import { schoolMotto, schoolNameHindi } from "../lib/school-profile";
+import { schoolMotto } from "../lib/school-profile";
 
 const values = [
   ["Integrity", "Be honest, stand up for what is right and take responsibility for your actions."],
@@ -11,7 +11,6 @@ const values = [
 export default function SchoolAbout() {
   return (
     <section className="school-details" id="school-profile">
-      <p lang="hi">{schoolNameHindi}</p>
       <h2>{schoolMotto}</h2>
       <dl className="school-facts">
         <div><dt>Board</dt><dd>Madhya Pradesh State Board</dd></div>
