@@ -95,9 +95,7 @@
 .faculty-hero .faculty-eyebrow { color: #f0cf84; }
 .faculty-hero p { max-width: 29rem; }
 .faculty-hero .gold-button { margin-top: 1.35rem; }
-.faculty-leadership { scroll-margin-top: 105px; display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 7vw, 6rem); padding-block: clamp(2.5rem, 7vw, 5.5rem); }
-.faculty-leadership img { display: block; width: 100%; max-width: 330px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 46%; border-radius: .5rem; }
-.faculty-leadership h2 { margin-top: .5rem; }
+.faculty-leadership { scroll-margin-top: 105px; padding-block: clamp(2.5rem, 7vw, 5.5rem); }
 .faculty-leadership a { display: inline-block; margin-top: 1.2rem; text-decoration: underline; text-underline-offset: .25em; }
 .faculty-stages { background: #10253e; color: #fff9eb; padding-block: clamp(2.5rem, 6vw, 5rem); }
 .faculty-stage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
@@ -105,8 +103,7 @@
 .faculty-stage-grid .faculty-eyebrow { color: #f0cf84; }
 .faculty-contact { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; padding-block: clamp(2.5rem, 6vw, 5rem); }
 @media (max-width: 720px) {
-  .faculty-stage-grid, .faculty-leadership { grid-template-columns: 1fr; }
-  .faculty-leadership img { max-width: 270px; }
+  .faculty-stage-grid { grid-template-columns: 1fr; }
   .faculty-hero::after { background: linear-gradient(90deg, #07192ff2, #07192fad); }
 }
 

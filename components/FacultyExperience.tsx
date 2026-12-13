@@ -1,3 +1,5 @@
+import SchoolLeadership from "./SchoolLeadership";
+
 const teachingStages = [
   {
     title: "Early years",
@@ -24,24 +26,21 @@ export default function FacultyExperience() {
         <div className="faculty-wrap">
           <p className="faculty-eyebrow">Unique Higher Secondary School</p>
           <h1>Our faculty</h1>
-          <p>Meet the principal and see how our teachers support students from Nursery to Class 12.</p>
-          <a href="#faculty-leadership" className="gold-button">Meet the principal</a>
+          <p>Meet the school leadership and explore English-medium teaching from Nursery to Class 12 under the Madhya Pradesh State Board.</p>
+          <a href="#faculty-leadership" className="gold-button">Meet our leadership</a>
         </div>
       </section>
 
-      <section className="faculty-wrap faculty-leadership" id="faculty-leadership" aria-labelledby="faculty-principal">
-        <img src="/school-media/campus/principal-portrait.webp" alt="Principal Mrs. Lalita Deshmukh" width={960} height={1280} loading="lazy" />
-        <div>
-          <p className="faculty-eyebrow">Principal</p>
-          <h2 id="faculty-principal">Mrs. Lalita Deshmukh</h2>
-          <p>Mrs. Lalita Deshmukh leads Unique Higher Secondary School in Sadar, Betul. The school’s teaching approach brings together classroom discussion, activity-based learning and digital lessons.</p>
-          <a href="/about#school-profile">Explore the school’s vision and values <span aria-hidden="true">→</span></a>
-        </div>
+      <section className="faculty-wrap faculty-leadership" id="faculty-leadership" aria-labelledby="faculty-leadership-title">
+        <h2 id="faculty-leadership-title">School leadership</h2>
+        <SchoolLeadership />
+        <a href="/about#school-profile">Explore the school’s vision and values <span aria-hidden="true">→</span></a>
       </section>
 
       <section className="faculty-stages" aria-labelledby="faculty-stages-title">
         <div className="faculty-wrap">
           <h2 id="faculty-stages-title">Teaching across school years</h2>
+          <p>Our teachers use digital smart boards, guided practice and hands-on activities to help students participate and understand what they learn.</p>
           <div className="faculty-stage-grid">
             {teachingStages.map(({ title, grades, description }) => (
               <article key={title}>
