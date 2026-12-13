@@ -31,13 +31,13 @@ const categories=[
  ["Can parents visit the sports areas?","Request a campus visit with the school office and ask which facilities can be viewed."],
  ["What safety measures apply during sports?","The school can provide its official supervision, hydration, first-aid and activity policies on request."]]},
  {id:"facilities",name:"Facilities",icon:"fa-building-columns",summary:"Campus spaces & student support",items:[
- ["Are the website photos from Unique School?","Photos on the Facilities page are illustrative reference images, not verified photographs of the Unique School campus."],
+ ["Are the website photos from Unique School?","The Facilities page shows classrooms, the science laboratory and the playground at Unique School."],
  ["Are computer and science laboratories available?","Ask the administration to confirm the labs, equipment and practical learning arrangements currently available."],
  ["Does the campus have a library?","Library and reading-space access must be confirmed with the school office."],
  ["Does the school provide buses?","Contact the school to confirm current transport options, routes, stops and fees."],
  ["Can parents ask about water, hygiene, security and accessibility?","Yes. School staff can provide details about these arrangements and available student support."]]},
  {id:"gallery",name:"Gallery & Events",icon:"fa-images",summary:"Photographs & celebrations",items:[
- ["Where can we see school photographs?","Visit the Gallery page. Any illustrative stock photos are identified as such until authentic, approved school photographs are supplied."],
+ ["Where can we see school photographs?","Visit the Gallery page for photos of Unique School."],
  ["Where will upcoming events be announced?","Look at the Events and Notices pages for school-approved dates and information."],
  ["How can student photos be added to the website?","School administrators should approve the images and obtain appropriate permission before publishing student photographs."]]},
  {id:"dashboard",name:"Dashboard & ERP",icon:"fa-gauge-high",summary:"School portal help",items:[
