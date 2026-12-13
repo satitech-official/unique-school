@@ -5,6 +5,9 @@ import {useCallback,useEffect,useMemo,useState} from "react";
 type Photo={id:string;title:string;category:string;image:string;note:string;aspect:"wide"|"tall"|"normal"};
 const photos: Photo[] = [
   { id: "school-spirit", title: "School spirit", category: "Student Life", image: "/school-media/student-life/school-spirit.webp", note: "Students waving and holding notebooks in the courtyard", aspect: "wide" },
+  { id: "courtyard-portrait", title: "Courtyard portrait", category: "Student Life", image: "/school-media/student-life/courtyard-portrait.webp", note: "Students posing with two adults outside the classrooms", aspect: "normal" },
+  { id: "friends-at-school", title: "Friends at school", category: "Student Life", image: "/school-media/student-life/friends-at-school.webp", note: "Classmates making heart and peace signs for a group photo", aspect: "normal" },
+  { id: "classmates-with-books", title: "Classmates with books", category: "Student Life", image: "/school-media/student-life/classmates-with-books.webp", note: "Six students posing with textbooks and backpacks in the courtyard", aspect: "normal" },
   { id: "school-colours", title: "School colours", category: "Student Life", image: "/school-media/student-life/school-colours.webp", note: "Students lined up in red, blue, yellow and green school uniforms", aspect: "normal" },
   { id: "courtyard-group", title: "Courtyard group portrait", category: "Student Life", image: "/school-media/student-life/courtyard-group.webp", note: "Students posing together in two rows in the school courtyard", aspect: "normal" },
   { id: "campus-group", title: "Group photo on campus", category: "Student Life", image: "/school-media/student-life/campus-group.webp", note: "Wide group photo with classrooms in the background", aspect: "normal" },
