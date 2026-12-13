@@ -6,8 +6,28 @@ type Photo={id:string;title:string;category:string;image:string;note:string;aspe
 const photos: Photo[] = [
   { id: "classroom", title: "Classroom learning", category: "Classroom", image: "/school-media/classroom.webp", note: "Students seated in a classroom at Unique School", aspect: "wide" },
   { id: "smart-board", title: "Digital smart board", category: "Classroom", image: "/school-media/smart-board.webp", note: "Smart board displaying a science lesson", aspect: "normal" },
+  { id: "school-front", title: "School frontage", category: "Campus", image: "/school-media/campus/school-front.webp", note: "Unique Higher Secondary School frontage", aspect: "wide" },
+  { id: "courtyard", title: "School courtyard", category: "Campus", image: "/school-media/campus/courtyard.webp", note: "School courtyard and classroom buildings", aspect: "wide" },
+  { id: "science-lab", title: "Science laboratory", category: "Facilities", image: "/school-media/campus/science-lab.webp", note: "Science laboratory and glassware", aspect: "normal" },
+  { id: "early-years-play", title: "Early years play area", category: "Facilities", image: "/school-media/campus/early-years-play.webp", note: "Early years play area with ride-on toys", aspect: "normal" },
+  { id: "digital-lesson", title: "Digital classroom lesson", category: "Classroom", image: "/school-media/campus/digital-lesson.webp", note: "Teacher leading a lesson with a digital display", aspect: "normal" },
+  { id: "classroom-murals", title: "Classroom murals", category: "Classroom", image: "/school-media/campus/classroom-murals.webp", note: "Classroom with hand-painted murals", aspect: "normal" },
+  { id: "classroom-writing", title: "Classroom writing", category: "Classroom", image: "/school-media/campus/classroom-writing.webp", note: "Students working in their notebooks", aspect: "normal" },
+  { id: "principal-office", title: "Principal at work", category: "Leadership", image: "/school-media/campus/principal-office.webp", note: "Principal at her office desk", aspect: "normal" },
+  { id: "shaded-courtyard", title: "Shaded courtyard", category: "Campus", image: "/school-media/campus/shaded-courtyard.webp", note: "Shaded courtyard and classroom entrance", aspect: "normal" },
+  { id: "outdoor-playground", title: "Outdoor playground", category: "Facilities", image: "/school-media/campus/outdoor-playground.webp", note: "Outdoor playground with slides and wall murals", aspect: "normal" },
+  { id: "reception", title: "Reception area", category: "Campus", image: "/school-media/campus/reception.webp", note: "School reception area", aspect: "normal" },
+  { id: "covered-walkway", title: "Covered walkway", category: "Campus", image: "/school-media/campus/covered-walkway.webp", note: "Covered walkway into the school courtyard", aspect: "normal" },
+  { id: "campus-rules", title: "Campus rules", category: "Campus", image: "/school-media/campus/campus-rules.webp", note: "Campus rules and regulations board", aspect: "normal" },
+  { id: "early-years-class", title: "Early years classroom", category: "Classroom", image: "/school-media/campus/early-years-class.webp", note: "Early years classroom with educational murals", aspect: "normal" },
+  { id: "classroom-study", title: "Study time", category: "Classroom", image: "/school-media/campus/classroom-study.webp", note: "Students studying at their desks", aspect: "normal" },
+  { id: "principal-portrait", title: "Principal’s portrait", category: "Leadership", image: "/school-media/campus/principal-portrait.webp", note: "Principal Mrs. Lalita Deshmukh", aspect: "normal" },
+  { id: "classroom-written-work", title: "Written assignments", category: "Classroom", image: "/school-media/campus/classroom-written-work.webp", note: "Students working on written assignments", aspect: "normal" },
+  { id: "classroom-seated-work", title: "Classroom exercises", category: "Classroom", image: "/school-media/campus/classroom-seated-work.webp", note: "Students writing at shared desks", aspect: "normal" },
+  { id: "classroom-desk-work", title: "Desk work", category: "Classroom", image: "/school-media/campus/classroom-desk-work.webp", note: "Students completing classroom work", aspect: "normal" },
+  { id: "classroom-wide", title: "Classroom in session", category: "Classroom", image: "/school-media/campus/classroom-wide.webp", note: "Wide view of students working in class", aspect: "normal" },
 ];
-const filters = ["All", "Classroom"];
+const filters = ["All", "Classroom", "Campus", "Facilities", "Leadership"];
 const img=(id:string,width=1300)=>id.startsWith("/")?id:"https://images.unsplash.com/"+id+"?auto=format&fit=crop&w="+width+"&q=82";
 function GalleryPhoto({id,alt,priority=false}:{id:string;alt:string;priority?:boolean}){const [error,setError]=useState(false);return <img src={img(error?"photo-1509062522246-3755977927d7":id)} alt={alt} loading={priority?"eager":"lazy"} onError={()=>setError(true)}/>}
 export default function GalleryExperience(){
@@ -27,7 +47,7 @@ export default function GalleryExperience(){
   <span className="ug-vertical" aria-hidden="true">MEMORIES / MOMENTS / DISCOVERIES</span>
  </section>
  <div className="ug-ribbon" aria-label="Gallery themes"><div className="ug-ribbon-track">{[0,1].map(repeat=>["LEARN","CREATE","PLAY","DISCOVER","BELONG","CELEBRATE"].map((word,i)=><span key={repeat+"-"+i}>{word}<i className="fa-solid fa-asterisk" aria-hidden="true"/></span>))}</div></div>
- <section className="ug-intro ug-shell"><div><p className="ug-kicker">01 / THROUGH THE LENS</p><h2>Life, in <em>every frame.</em></h2></div><div><p>Classroom photos and videos from Unique Higher Secondary School in Sadar, Betul.</p></div></section>
+ <section className="ug-intro ug-shell"><div><p className="ug-kicker">01 / THROUGH THE LENS</p><h2>Life, in <em>every frame.</em></h2></div><div><p>Campus, classroom and school life photos and videos from Unique Higher Secondary School in Sadar, Betul.</p></div></section>
  <section className="ug-gallery-main" id="ug-gallery-content"><div className="ug-shell"><div className="ug-head"><div><span className="ug-kicker">02 / EXPLORE OUR GALLERY</span><h2>Every picture has <em>a place.</em></h2></div><p>Choose a theme, browse the visual stories and open any image to explore it in detail.</p></div>
  <div className="ug-toolbar"><div className="ug-filter" role="group" aria-label="Photo categories">{filters.map(f=><button type="button" key={f} className={active===f?"selected":""} aria-pressed={active===f} onClick={()=>choose(f)}>{f}</button>)}</div><div className="ug-sort"><label htmlFor="ug-sort"><i className="fa-solid fa-arrow-down-wide-short" aria-hidden="true"/> Sort</label><select id="ug-sort" value={order} onChange={e=>setOrder(e.target.value as "featured"|"a-z")}><option value="featured">Featured</option><option value="a-z">Title A–Z</option></select></div></div>
  <div className="ug-count" aria-live="polite"><span><b>{all.length.toString().padStart(2,"0")}</b> {active==="All"?"visual stories":active.toLowerCase()+" moments"}</span><span>SCHOOL PHOTO COLLECTION</span></div>

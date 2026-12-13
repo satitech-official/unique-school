@@ -20,7 +20,7 @@ export default function SchoolAbout() {
       </dl>
       <h2>School leadership</h2>
       <div className="school-details-grid">
-        <article><h3>Mrs. Lalita Deshmukh</h3><p>Principal</p></article>
+        <article><img src="/school-media/campus/principal-portrait.webp" alt="Principal Mrs. Lalita Deshmukh" width={300} height={400} loading="lazy" style={{width:"100%",maxWidth:300,height:"auto",borderRadius:12,marginBottom:16}}/><h3>Mrs. Lalita Deshmukh</h3><p>Principal</p></article>
         <article><h3>Mr. Sanjay Balapure</h3><p>Director</p></article>
       </div>
       <div className="school-details-grid">
