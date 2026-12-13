@@ -1,5 +1,3 @@
-import SchoolLeadership from "./SchoolLeadership";
-
 const teachingStages = [
   {
     title: "Early years",
@@ -26,15 +24,20 @@ export default function FacultyExperience() {
         <div className="faculty-wrap">
           <p className="faculty-eyebrow">Unique Higher Secondary School</p>
           <h1>Our faculty</h1>
-          <p>Meet the school leadership and explore English-medium teaching from Nursery to Class 12 under the Madhya Pradesh State Board.</p>
-          <a href="#faculty-leadership" className="gold-button">Meet our leadership</a>
+          <p>Meet the principal and explore English-medium teaching from Nursery to Class 12 under the Madhya Pradesh State Board.</p>
+          <a href="#faculty-leadership" className="gold-button">Meet the principal</a>
         </div>
       </section>
 
       <section className="faculty-wrap faculty-leadership" id="faculty-leadership" aria-labelledby="faculty-leadership-title">
-        <h2 id="faculty-leadership-title">School leadership</h2>
-        <SchoolLeadership />
-        <a href="/about#school-profile">Explore the school’s vision and values <span aria-hidden="true">→</span></a>
+        <div className="faculty-principal-card">
+          <img src="/school-media/campus/principal-portrait.webp" alt="" width={960} height={1280} loading="lazy" />
+          <div>
+            <p className="faculty-eyebrow">Principal</p>
+            <h2 id="faculty-leadership-title">Mrs. Lalita Deshmukh</h2>
+            <a href="/about#school-profile">Meet our school leadership <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
       </section>
 
       <section className="faculty-stages" aria-labelledby="faculty-stages-title">
