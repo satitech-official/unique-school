@@ -172,3 +172,24 @@
   margin: .3rem 0 .55rem;
 }
 .faculty-principal-card a { margin-top: 0; }
+
+/* Slightly larger crest across desktop and mobile navigation. */
+.site .premium-header .unique-official-logo {
+  width: 92px;
+  height: 86px;
+  flex: 0 0 92px;
+}
+@media (max-width: 1100px) {
+  .site .premium-header .unique-official-logo {
+    width: 70px;
+    height: 70px;
+    flex-basis: 70px;
+  }
+}
+@media (max-width: 480px) {
+  .site .premium-header .unique-official-logo {
+    width: 62px;
+    height: 62px;
+    flex-basis: 62px;
+  }
+}
