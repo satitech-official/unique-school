@@ -109,3 +109,44 @@
   .faculty-leadership img { max-width: 270px; }
   .faculty-hero::after { background: linear-gradient(90deg, #07192ff2, #07192fad); }
 }
+
+.school-leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 1.75rem);
+  margin: 1rem 0 2rem;
+}
+.school-leadership-card {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #e0e5ec;
+  border-radius: .75rem;
+  background: #fff;
+  color: #142640;
+}
+.school-leadership-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 48% 35%;
+}
+.school-leadership-card .school-leadership-principal { object-position: 50% 53%; }
+.school-leadership-card figcaption {
+  padding: 1rem clamp(1rem, 3vw, 1.5rem) 1.35rem;
+  border-top: 2px solid #bd9857;
+}
+.school-leadership-card p {
+  margin: 0 0 .35rem;
+  color: #795a24;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.school-leadership-card h3 { margin: 0; font: 400 clamp(1.35rem, 2.8vw, 2rem)/1.2 Georgia, serif; }
+@media (max-width: 600px) {
+  .school-leadership-grid { grid-template-columns: minmax(0, 1fr); }
+}

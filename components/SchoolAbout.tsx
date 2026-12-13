@@ -19,9 +19,21 @@ export default function SchoolAbout() {
         <div><dt>Location</dt><dd>Sadar, Betul, Madhya Pradesh</dd></div>
       </dl>
       <h2>School leadership</h2>
-      <div className="school-details-grid">
-        <article><img src="/school-media/campus/principal-portrait.webp" alt="Principal Mrs. Lalita Deshmukh" width={300} height={400} loading="lazy" style={{width:"100%",maxWidth:300,height:"auto",borderRadius:12,marginBottom:16}}/><h3>Mrs. Lalita Deshmukh</h3><p>Principal</p></article>
-        <article><h3>Mr. Sanjay Balapure</h3><p>Director</p></article>
+      <div className="school-leadership-grid">
+        <figure className="school-leadership-card">
+          <img className="school-leadership-principal" src="/school-media/campus/principal-portrait.webp" alt="Mrs. Lalita Deshmukh seated at her desk" width={960} height={1280} loading="lazy" />
+          <figcaption>
+            <p>Principal</p>
+            <h3>Mrs. Lalita Deshmukh</h3>
+          </figcaption>
+        </figure>
+        <figure className="school-leadership-card">
+          <img src="/school-media/campus/director-portrait.webp" alt="Mr. Sanjay Balapure seated at his desk" width={1280} height={853} loading="lazy" />
+          <figcaption>
+            <p>Director</p>
+            <h3>Mr. Sanjay Balapure</h3>
+          </figcaption>
+        </figure>
       </div>
       <div className="school-details-grid">
         <article>
