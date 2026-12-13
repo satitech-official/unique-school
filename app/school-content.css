@@ -342,3 +342,25 @@
     grid-template-columns: 1fr;
   }
 }
+
+.faq-hero .faq-hero-photo {
+  margin: 0;
+  min-width: 0;
+  padding: .5rem;
+  border: 1px solid #e4bd7680;
+  border-radius: .85rem;
+  background: #ffffff12;
+}
+.faq-hero-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: .45rem;
+}
+@media (max-width: 760px) {
+  .faq-hero .faq-hero-split {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
