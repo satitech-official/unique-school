@@ -46,6 +46,9 @@ const photos: Photo[] = [
   { id: "courtyard-friends-portrait", title: "Friends in the courtyard", category: "Student Life", image: "/school-media/student-life/courtyard-friends-portrait.webp", note: "Friends in the courtyard at Unique School", aspect: "tall" },
   { id: "student-book-portrait", title: "Students with textbooks", category: "Student Life", image: "/school-media/student-life/student-book-portrait.webp", note: "Students with textbooks at Unique School", aspect: "normal" },
 ];
+const featuredIds = ["school-spirit", "classroom-writing", "science-lab", "school-front", "digital-lesson", "courtyard-portrait"];
+const featuredPhotos = featuredIds.flatMap(id => photos.filter(photo => photo.id === id));
+const galleryPhotos = [...featuredPhotos, ...photos.filter(photo => !featuredIds.includes(photo.id))];
 const filters = ["All", "Student Life", "Classroom", "Campus", "Facilities", "Leadership"];
 function GalleryPhoto({ id, alt, priority = false }: { id: string; alt: string; priority?: boolean }) {
   return <img src={id} alt={alt} loading={priority ? "eager" : "lazy"} decoding="async" />;
@@ -55,26 +58,37 @@ export default function GalleryExperience(){
  const [view,setView]=useState<number|null>(null);
  const [visibleCount,setVisibleCount]=useState(9);
  const [order,setOrder]=useState<"featured"|"a-z">("featured");
- const all=useMemo(()=>{const rows=photos.filter(p=>active==="All"||p.category===active);return order==="a-z"?[...rows].sort((a,b)=>a.title.localeCompare(b.title)):rows},[active,order]);
+ const all=useMemo(()=>{const rows=galleryPhotos.filter(p=>active==="All"||p.category===active);return order==="a-z"?[...rows].sort((a,b)=>a.title.localeCompare(b.title)):rows},[active,order]);
  const displayed=all.slice(0,visibleCount);
  const selected=view===null?null:all[view]??null;
  const choose=useCallback((value:string)=>{setActive(value);setVisibleCount(9);setView(null)},[]);
  useEffect(()=>{if(view===null)return;const onKey=(e:KeyboardEvent)=>{if(e.key==="Escape")setView(null);if(e.key==="ArrowRight")setView(v=>v===null?null:(v+1)%all.length);if(e.key==="ArrowLeft")setView(v=>v===null?null:(v+all.length-1)%all.length)};document.addEventListener("keydown",onKey);return()=>document.removeEventListener("keydown",onKey)},[view,all.length]);
  return <main className="ug-gallery">
  <section className="ug-hero">
-  <div className="ug-shell ug-hero-grid"><div><span className="ug-label"><i className="fa-solid fa-camera-retro" aria-hidden="true"/> UNIQUE SCHOOL · VISUAL JOURNAL</span><h1>School gallery</h1><p>Browse photos and videos from Unique Higher Secondary School, Sadar, Betul.</p><div className="ug-hero-buttons"><a href="#ug-gallery-content">Explore the gallery <i className="fa-solid fa-arrow-down" aria-hidden="true"/></a><a href="/student-life">Discover student life <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"/></a></div></div><div className="ug-hero-ticket" aria-hidden="true"><span>THE VISUAL JOURNAL</span><b>STORIES</b><small>SADAR • BETUL</small></div></div>
-  <span className="ug-vertical" aria-hidden="true">MEMORIES / MOMENTS / DISCOVERIES</span>
+  <div className="ug-shell ug-hero-grid">
+   <div>
+    <span className="ug-label">UNIQUE SCHOOL · SADAR, BETUL</span>
+    <h1>School <em>gallery.</em></h1>
+    <p>Step inside our classrooms, explore the campus and see students in action.</p>
+    <div className="ug-hero-buttons">
+     <a href="#ug-gallery-content">Browse photos <i className="fa-solid fa-arrow-down" aria-hidden="true"/></a>
+     <a href="#school-videos">Watch videos <i className="fa-solid fa-play" aria-hidden="true"/></a>
+    </div>
+   </div>
+   <figure className="ug-cover">
+    <img src="/school-media/student-life/learning-together.webp" alt="Unique School students with books in the school courtyard" fetchPriority="high" />
+    <figcaption>Students in the school courtyard</figcaption>
+   </figure>
+  </div>
  </section>
- <div className="ug-ribbon" aria-label="Gallery themes"><div className="ug-ribbon-track">{[0,1].map(repeat=>["LEARN","CREATE","PLAY","DISCOVER","BELONG","CELEBRATE"].map((word,i)=><span key={repeat+"-"+i}>{word}<i className="fa-solid fa-asterisk" aria-hidden="true"/></span>))}</div></div>
- <section className="ug-intro ug-shell"><div><p className="ug-kicker">THROUGH THE LENS</p><h2>Life, in <em>every frame.</em></h2></div><div><p>Campus, classroom and school life photos and videos from Unique Higher Secondary School in Sadar, Betul.</p></div></section>
  <section className="ug-gallery-main" id="ug-gallery-content"><div className="ug-shell"><div className="ug-head"><div><span className="ug-kicker">EXPLORE OUR GALLERY</span><h2>School photos</h2></div><p>Choose a theme, browse the photos and open any image to explore it in detail.</p></div>
  <div className="ug-toolbar"><div className="ug-filter" role="group" aria-label="Photo categories">{filters.map(f=><button type="button" key={f} className={active===f?"selected":""} aria-pressed={active===f} onClick={()=>choose(f)}>{f}</button>)}</div><div className="ug-sort"><label htmlFor="ug-sort"><i className="fa-solid fa-arrow-down-wide-short" aria-hidden="true"/> Sort</label><select id="ug-sort" value={order} onChange={e=>setOrder(e.target.value as "featured"|"a-z")}><option value="featured">Featured</option><option value="a-z">Title A–Z</option></select></div></div>
- <div className="ug-count" aria-live="polite"><span><b>{all.length.toString().padStart(2,"0")}</b> {active==="All"?"visual stories":active.toLowerCase()+" photos"}</span><span>SCHOOL PHOTO COLLECTION</span></div>
- <div className="ug-grid" key={active+"-"+order}>{displayed.map((p,i)=><button className={"ug-tile "+(active==="All"&&order==="featured"?p.aspect:"normal")} type="button" key={p.id} onClick={()=>setView(i)} aria-label={"View "+p.title+" full screen"}><GalleryPhoto id={p.image} alt={p.note}/><span className="ug-tile-top">{p.category}</span><span className="ug-tile-content"><span><small>{p.category.toUpperCase()}</small><strong>{p.title}</strong></span><i className="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"/></span></button>)}</div>
+ <div className="ug-count" aria-live="polite"><span><b>{all.length}</b> {active==="All"?"photos":active.toLowerCase()+" photos"}</span></div>
+ <div className="ug-grid" key={active+"-"+order}>{displayed.map((p,i)=><button className={"ug-tile "+(active==="All"&&order==="featured"?p.aspect:"normal")} type="button" key={p.id} onClick={()=>setView(i)} aria-label={"View "+p.title+" full screen"}><GalleryPhoto id={p.image} alt={p.note}/><span className="ug-tile-top">{p.category}</span><span className="ug-tile-content"><span><strong>{p.title}</strong></span><i className="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"/></span></button>)}</div>
  {visibleCount<all.length&&<div className="ug-load"><button type="button" onClick={()=>setVisibleCount(n=>n+6)}><i className="fa-solid fa-images" aria-hidden="true"/> Load more photos <i className="fa-solid fa-arrow-down" aria-hidden="true"/></button></div>}
  </div></section>
- <SchoolVideoGallery />
+ <div className="ug-video-section"><SchoolVideoGallery /></div>
  <section className="ug-end"><div className="ug-shell"><p className="ug-kicker">COME SEE FOR YOURSELF</p><h2>Discover Unique <em>in person.</em></h2><p>Explore admissions, connect with the school or request a campus visit.</p><div><a href="/admission">Explore admissions <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a><a href="https://wa.me/919452003222?text=Hello%20Unique%20School%2C%20I%20would%20like%20to%20request%20a%20campus%20visit." rel="noopener noreferrer" target="_blank"><i className="fa-brands fa-whatsapp" aria-hidden="true"/> Request a visit</a></div></div></section>
- {selected&&<div className="ug-lightbox" role="dialog" aria-modal="true" aria-label="Gallery image preview" onClick={()=>setView(null)}><button className="ug-close" aria-label="Close image" type="button" onClick={()=>setView(null)}><i className="fa-solid fa-xmark" aria-hidden="true"/></button><button className="ug-prev" type="button" aria-label="Previous image" onClick={e=>{e.stopPropagation();setView(v=>v===null?null:(v+all.length-1)%all.length)}}><i className="fa-solid fa-chevron-left" aria-hidden="true"/></button><div className="ug-lightbox-body" onClick={e=>e.stopPropagation()}><GalleryPhoto id={selected.image} alt={selected.note} priority/><div><div><small>{selected.category.toUpperCase()} · {view!+1} / {all.length}</small><h3>{selected.title}</h3><p>{selected.note} · Not an actual Unique School photo.</p></div><button type="button" onClick={()=>setView(null)}>Close <i className="fa-solid fa-xmark" aria-hidden="true"/></button></div></div><button className="ug-next" type="button" aria-label="Next image" onClick={e=>{e.stopPropagation();setView(v=>v===null?null:(v+1)%all.length)}}><i className="fa-solid fa-chevron-right" aria-hidden="true"/></button></div>}
+ {selected&&<div className="ug-lightbox" role="dialog" aria-modal="true" aria-label="Gallery image preview" onClick={()=>setView(null)}><button className="ug-close" aria-label="Close image" type="button" onClick={()=>setView(null)}><i className="fa-solid fa-xmark" aria-hidden="true"/></button><button className="ug-prev" type="button" aria-label="Previous image" onClick={e=>{e.stopPropagation();setView(v=>v===null?null:(v+all.length-1)%all.length)}}><i className="fa-solid fa-chevron-left" aria-hidden="true"/></button><div className="ug-lightbox-body" onClick={e=>e.stopPropagation()}><GalleryPhoto id={selected.image} alt={selected.note} priority/><div><div><small>{selected.category.toUpperCase()} · {view!+1} / {all.length}</small><h3>{selected.title}</h3><p>{selected.note}</p></div><button type="button" onClick={()=>setView(null)}>Close <i className="fa-solid fa-xmark" aria-hidden="true"/></button></div></div><button className="ug-next" type="button" aria-label="Next image" onClick={e=>{e.stopPropagation();setView(v=>v===null?null:(v+1)%all.length)}}><i className="fa-solid fa-chevron-right" aria-hidden="true"/></button></div>}
  </main>
 }
