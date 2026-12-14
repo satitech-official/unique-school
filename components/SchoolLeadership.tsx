@@ -8,13 +8,31 @@ export default function SchoolLeadership() {
           <h3>Mrs. Lalita Deshmukh</h3>
         </figcaption>
       </figure>
-      <figure className="school-leadership-card">
-        <img src="/school-media/campus/director-portrait.webp" alt="Mr. Sanjay Balapure seated at his desk" width={1280} height={853} loading="lazy" />
-        <figcaption>
-          <p>Director</p>
-          <h3>Mr. Sanjay Balapure</h3>
-        </figcaption>
-      </figure>
     </div>
+  );
+}
+
+const committeeMembers = [
+  { name: "Mr. Sanjay Balapure", role: "Director", image: "director-portrait", width: 1280, height: 853 },
+  { name: "Mr. Nirgun Deshmukh", role: "Treasurer", image: "nirgun-deshmukh", width: 853, height: 1280 },
+  { name: "Mr. Krishna Khashdev", role: "Samiti Member · Principal, VVM College", image: "krishna-khashdev", width: 381, height: 492 },
+] as const;
+
+export function SchoolCommittee() {
+  return (
+    <section id="school-samiti" aria-labelledby="school-samiti-title">
+      <h2 id="school-samiti-title">School Management Committee (Samiti)</h2>
+      <div className="school-leadership-grid">
+        {committeeMembers.map(({ name, role, image, width, height }) => (
+          <figure className="school-leadership-card" key={name}>
+            <img src={`/school-media/campus/${image}.webp`} alt="" width={width} height={height} loading="lazy" />
+            <figcaption>
+              <p>{role}</p>
+              <h3>{name}</h3>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
   );
 }

@@ -1,4 +1,4 @@
-import SchoolLeadership from "./SchoolLeadership";
+import SchoolLeadership, { SchoolCommittee } from "./SchoolLeadership";
 import { schoolMotto } from "../lib/school-profile";
 
 const values = [
@@ -22,6 +22,7 @@ export default function SchoolAbout() {
       </dl>
       <h2>School leadership</h2>
       <SchoolLeadership />
+      <SchoolCommittee />
       <section id="principals-welcome" aria-labelledby="principals-welcome-title">
         <h2 id="principals-welcome-title">Principal’s welcome</h2>
         <div className="school-details-grid">
