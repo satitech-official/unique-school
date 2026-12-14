@@ -88,6 +88,18 @@ export default function FacultyExperience() {
             <p className="faculty-eyebrow">Accountant</p>
             <h3>Sarita Suryawanshi</h3>
           </article>
+          <article>
+            <img
+              src="/school-media/faculty/pushpluta-dongre.webp"
+              alt=""
+              width={252}
+              height={336}
+              loading="lazy"
+              style={{ display: "block", width: "100%", height: "auto", marginBottom: "1rem" }}
+            />
+            <p className="faculty-eyebrow">Coordinator</p>
+            <h3>Pushpluta Dongre</h3>
+          </article>
         </div>
       </section>
 
