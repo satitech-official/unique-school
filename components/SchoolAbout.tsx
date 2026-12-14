@@ -17,6 +17,8 @@ export default function SchoolAbout() {
         <div><dt>Teaching medium</dt><dd>English</dd></div>
         <div><dt>Classes offered</dt><dd>Nursery to Class 12</dd></div>
         <div><dt>Location</dt><dd>Sadar, Betul, Madhya Pradesh</dd></div>
+        <div><dt>Enrolled students</dt><dd>916</dd></div>
+        <div><dt>Total teachers</dt><dd>29</dd></div>
       </dl>
       <h2>School leadership</h2>
       <SchoolLeadership />

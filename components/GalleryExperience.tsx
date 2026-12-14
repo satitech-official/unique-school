@@ -4,6 +4,14 @@ import {useCallback,useEffect,useMemo,useState} from "react";
 
 type Photo={id:string;title:string;category:string;image:string;note:string;aspect:"wide"|"tall"|"normal"};
 const photos: Photo[] = [
+  {"id":"morning-assembly","title":"Morning assembly","category":"Student Life","image":"/school-media/gallery/morning-assembly.webp","note":"Students standing in rows during assembly in the school courtyard","aspect":"normal"},
+  {"id":"tricolour-dance","title":"Tricolour dance performance","category":"Events","image":"/school-media/gallery/tricolour-dance.webp","note":"Students performing a dance on the school stage","aspect":"normal"},
+  {"id":"cultural-costumes","title":"Cultural programme","category":"Events","image":"/school-media/gallery/cultural-costumes.webp","note":"Students in traditional costumes on stage","aspect":"normal"},
+  {"id":"independence-day-march","title":"Independence Day march","category":"Events","image":"/school-media/gallery/independence-day-march.webp","note":"Students marching with Indian flags in their house colours","aspect":"normal"},
+  {"id":"heritage-visit","title":"Heritage visit","category":"School Trips","image":"/school-media/gallery/heritage-visit.webp","note":"School group posing in front of a historic building","aspect":"normal"},
+  {"id":"house-flag-bearers","title":"School house flag bearers","category":"Student Life","image":"/school-media/gallery/house-flag-bearers.webp","note":"Students holding coloured house flags at a school ceremony","aspect":"normal"},
+  {"id":"student-activity-stalls","title":"Student activity stalls","category":"Student Life","image":"/school-media/gallery/student-activity-stalls.webp","note":"Students and visitors gathered around activity tables","aspect":"normal"},
+  {"id":"rock-shelter-visit","title":"Rock shelter visit","category":"School Trips","image":"/school-media/gallery/rock-shelter-visit.webp","note":"School group gathered under a rock shelter","aspect":"normal"},
   { id: "school-spirit", title: "School spirit", category: "Student Life", image: "/school-media/student-life/school-spirit.webp", note: "Students waving and holding notebooks in the courtyard", aspect: "wide" },
   { id: "courtyard-portrait", title: "Courtyard portrait", category: "Student Life", image: "/school-media/student-life/courtyard-portrait.webp", note: "Students posing with two adults outside the classrooms", aspect: "normal" },
   { id: "friends-at-school", title: "Friends at school", category: "Student Life", image: "/school-media/student-life/friends-at-school.webp", note: "Classmates making heart and peace signs for a group photo", aspect: "normal" },
@@ -46,10 +54,10 @@ const photos: Photo[] = [
   { id: "courtyard-friends-portrait", title: "Friends in the courtyard", category: "Student Life", image: "/school-media/student-life/courtyard-friends-portrait.webp", note: "Friends in the courtyard at Unique School", aspect: "tall" },
   { id: "student-book-portrait", title: "Students with textbooks", category: "Student Life", image: "/school-media/student-life/student-book-portrait.webp", note: "Students with textbooks at Unique School", aspect: "normal" },
 ];
-const featuredIds = ["school-spirit", "classroom-writing", "science-lab", "school-front", "digital-lesson", "courtyard-portrait"];
+const featuredIds = ["morning-assembly", "tricolour-dance", "house-flag-bearers", "heritage-visit", "classroom-writing", "science-lab", "school-front", "digital-lesson", "independence-day-march"];
 const featuredPhotos = featuredIds.flatMap(id => photos.filter(photo => photo.id === id));
 const galleryPhotos = [...featuredPhotos, ...photos.filter(photo => !featuredIds.includes(photo.id))];
-const filters = ["All", "Student Life", "Classroom", "Campus", "Facilities", "Leadership"];
+const filters = ["All", "Student Life", "Classroom", "Campus", "Facilities", "Leadership", "Events", "School Trips"];
 function GalleryPhoto({ id, alt, priority = false }: { id: string; alt: string; priority?: boolean }) {
   return <img src={id} alt={alt} loading={priority ? "eager" : "lazy"} decoding="async" />;
 }
