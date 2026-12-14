@@ -9,7 +9,7 @@ const teachers = [
   {"name":"Mr. Nawalkishor Harode","designation":"PRT","subject":"","qualification":"B.Sc. (Mathematics), D.Ed.","experience":4,"portrait":"nawalkishor-harode"},
   {"name":"Kanchan Gayakwad","designation":"PRT","subject":"Mathematics","qualification":"M.Sc. (Mathematics)","experience":6,"portrait":"kanchan-gayakwad"},
   {"name":"Vaishali Gangare","designation":"PRT","subject":"","qualification":"M.Sc. (Mathematical Science)","experience":2,"portrait":"vaishali-gangare"},
-  {"name":"Ishita Pawar","designation":"PRT","subject":"","qualification":"B.Sc. (Industrial Chemistry), B.Ed.","experience":1,"portrait":""},
+  {"name":"Ishita Pawar","designation":"PRT","subject":"","qualification":"B.Sc. (Industrial Chemistry), B.Ed.","experience":1,"portrait":"ishita-pawar"},
   {"name":"Madhuri Ghodki","designation":"PRT","subject":"","qualification":"M.Sc. (Zoology), B.Ed., PGDCA","experience":9,"portrait":"madhuri-ghodki"},
   {"name":"Sweta Dounde","designation":"PRT","subject":"English","qualification":"M.A. (English), B.Ed.","experience":10,"portrait":"sweta-dounde"},
   {"name":"Dr. Preetibala Rathore","designation":"PRT","subject":"Home Science","qualification":"Ph.D., B.Ed., PGDCA","experience":9,"portrait":"preetibala-rathore"},
