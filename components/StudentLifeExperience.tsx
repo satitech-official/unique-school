@@ -21,6 +21,8 @@ export default function StudentLifeExperience(){const [active,setActive]=useStat
     <SchoolVideo id="group-activity" />
     <SchoolVideo id="student-presentation" />
     <SchoolVideo id="campus-event" />
+    <SchoolVideo id="exhibition-highlights" />
+    <SchoolVideo id="courtyard-performance" />
   </div>
 </section>
 <section className="ul-shell ul-creativity"><p className="ul-kicker">MORE TO EXPLORE</p><h2>Expression matters.</h2><div className="ul-creative-grid">{[["Creative corner","Artwork, poetry and student projects."],["Educational visits","Exploring learning beyond classroom walls."],["Wellbeing","Positive habits, safety and emotional wellbeing."],["Events & achievements","Celebrating school-approved student milestones."]].map((m,i)=><article key={m[0]}><b>0{i+1}</b><h3>{m[0]}</h3><p>{m[1]}</p></article>)}</div></section>
