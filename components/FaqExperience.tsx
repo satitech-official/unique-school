@@ -20,12 +20,12 @@ const categories=[
  ["Where can I find the current fees?","Request the latest officially approved fee details from the school. Fees are not collected through the website enquiry form."],
  ["Can I request a campus visit before applying?","Yes. Use the campus visit enquiry button and wait for the school to confirm a suitable appointment."]]},
  {id:"student-life",name:"Student Life",icon:"fa-children",summary:"Activities & everyday experience",items:[
- ["What activities can students take part in?","Explore the Student Life page for illustrative themes. Ask the school which clubs, creative activities and celebrations are currently offered."],
+ ["What activities can students take part in?","Explore photos and videos on the Student Life page. Ask the school about current clubs, creative activities and celebrations."],
  ["Does the school organise cultural events?","Please confirm current events, participation details and the annual schedule with school staff."],
  ["How are student achievements showcased?","Verified achievements may be published after school approval and appropriate student or guardian consent."],
  ["Can parents contribute to school activities?","Contact the school to ask about parent meetings, events and opportunities for involvement."]]},
  {id:"sports",name:"Sports",icon:"fa-futbol",summary:"Games, fitness & wellbeing",items:[
- ["Which sports are available?","The Sports page showcases illustrative activities. Confirm actual sports, equipment and facilities with the school office."],
+ ["Which sports are available?","Explore physical education and outdoor activities on the Sports page. Ask the school office which sports and training sessions are currently available."],
  ["Are coaching or training sessions available?","Ask about available coaching, the supervision arrangements and any training schedules."],
  ["Does the school participate in inter-school competitions?","Participation and results will be shown once verified; contact the school for the latest details."],
  ["Can parents visit the sports areas?","Request a campus visit with the school office and ask which facilities can be viewed."],
