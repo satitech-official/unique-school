@@ -146,7 +146,7 @@ export const schoolHindi:Record<string,string>={
 "LEARNING":"शिक्षा","LIFE.":"जीवन।","ADMISSIONS • ENQUIRY":"प्रवेश • पूछताछ",
 "ACADEMIC SESSION: CONFIRM WITH SCHOOL":"शैक्षणिक सत्र: विद्यालय से पुष्टि करें",
 "CLASS AVAILABILITY: ON ENQUIRY":"उपलब्ध कक्षाएँ: पूछताछ पर जानकारी",
-"ADMISSION HELPLINE: 9452003222":"प्रवेश हेल्पलाइन: 9452003222",
+"ADMISSION HELPLINE: 6267432843":"प्रवेश हेल्पलाइन: 6267432843",
 "01 / WELCOME":"01 / स्वागत","The next chapter begins with curiosity.":"अगला अध्याय जिज्ञासा से शुरू होता है।",
 "02 / WHY UNIQUE SCHOOL":"02 / यूनिक स्कूल क्यों?","More than just a classroom.":"सिर्फ कक्षा से कहीं अधिक।",
 "03 / HOW TO JOIN":"03 / प्रवेश कैसे लें","Five simple steps.":"पाँच आसान चरण।",
@@ -169,7 +169,7 @@ export const schoolHindi:Record<string,string>={
 "09 / LEARNING ENVIRONMENT":"09 / शैक्षणिक वातावरण","A glimpse of learning.":"पढ़ाई की एक झलक।",
 "Illustrative educational photographs, not verified photographs of Unique School's campus.":"ये उदाहरण के लिए शैक्षणिक तस्वीरें हैं, यूनिक स्कूल परिसर की सत्यापित तस्वीरें नहीं।",
 "View gallery":"गैलरी देखें","11 / NEED HELP?":"11 / सहायता चाहिए?","We're here to guide you.":"हम आपकी सहायता के लिए हैं।",
-"Call 9452003222":"9452003222 पर कॉल करें","WhatsApp office":"कार्यालय को व्हाट्सऐप करें",
+"Call 6267432843":"6267432843 पर कॉल करें","WhatsApp office":"कार्यालय को व्हाट्सऐप करें",
 };
 
 Object.assign(schoolHindi,{
@@ -519,7 +519,7 @@ Object.assign(schoolHindi,{
 "Where is Unique Higher Secondary School located?":"यूनिक हायर सेकंडरी स्कूल कहाँ स्थित है?",
 "The school is located near Kirad Mangal Bhawan, Sadar, Betul, Madhya Pradesh.":"यह विद्यालय किराड़ मंगल भवन के पास, सदर, बैतूल, मध्य प्रदेश में स्थित है।",
 "How can we contact the school office?":"विद्यालय कार्यालय से कैसे संपर्क करें?",
-"Call +91 94520 03222 or use the official enquiry options on the Contact page.":"+91 94520 03222 पर कॉल करें या संपर्क पृष्ठ पर उपलब्ध पूछताछ विकल्प का उपयोग करें।",
+"Call +91 62674 32843 or use the official enquiry options on the Contact page.":"+91 62674 32843 पर कॉल करें या संपर्क पृष्ठ पर उपलब्ध पूछताछ विकल्प का उपयोग करें।",
 "Can parents visit the school?":"क्या अभिभावक विद्यालय आ सकते हैं?",
 "Yes, you may request a campus visit. Please confirm the appointment with the school office before travelling.":"हाँ, आप विद्यालय भ्रमण का अनुरोध कर सकते हैं। आने से पहले कार्यालय से मिलने का समय निश्चित कर लें।",
 "Where can we find verified announcements?":"सत्यापित घोषणाएँ कहाँ मिलेंगी?",
@@ -585,7 +585,7 @@ Object.assign(schoolHindi,{
 "Is the ERP portal fully operational?":"क्या ईआरपी पोर्टल पूरी तरह सक्रिय है?",
 "Please verify the status of any ERP features with the school before relying on them for attendance, fees or student records.":"उपस्थिति, फीस या विद्यार्थी रिकॉर्ड के लिए ईआरपी सुविधाओं पर निर्भर होने से पहले उनकी स्थिति विद्यालय से सत्यापित करें।",
 "What is the school's contact number?":"विद्यालय का संपर्क नंबर क्या है?",
-"You can call +91 94520 03222.":"आप +91 94520 03222 पर कॉल कर सकते हैं।",
+"You can call +91 62674 32843.":"आप +91 62674 32843 पर कॉल कर सकते हैं।",
 "How do I reach the school?":"विद्यालय कैसे पहुँचें?",
 "The school is near Kirad Mangal Bhawan, Sadar, Betul, Madhya Pradesh. Use the directions link on the Contact page.":"विद्यालय किराड़ मंगल भवन के पास, सदर, बैतूल, मध्य प्रदेश में है। संपर्क पृष्ठ के दिशा-निर्देश लिंक का उपयोग करें।",
 "How can I enquire about transport?":"परिवहन के बारे में कैसे पूछताछ करें?",
