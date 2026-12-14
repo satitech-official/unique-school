@@ -2,6 +2,13 @@ export const schoolName = "Unique Higher Secondary School";
 export const schoolNameHindi = "यूनिक हायर सेकंडरी स्कूल बैतूल मध्य प्रदेश";
 export const schoolMotto = "Uniqueness in Every Mind, Excellence in Every Step";
 
+export const schoolInstagram = "https://www.instagram.com/uniqueschoolbetul/";
+
+export const schoolInstagramReels = {
+  parade: { title: "Tiranga Yatra", url: "https://www.instagram.com/reel/DcAcQLbx-7U/" },
+  trip: { title: "Shivtirth school trip", url: "https://www.instagram.com/reel/DHIKHUhMNHl/" },
+} as const;
+
 export const schoolVideos = [
   { id: "smart-class", title: "Smart classroom lesson" },
   { id: "student-presentation", title: "Student classroom presentation" },
@@ -19,6 +26,9 @@ export const schoolVideos = [
   { id: "ceremonial-lamp-lighting", title: "Ceremonial lamp lighting" },
   { id: "students-campus-procession", title: "Students’ campus procession" },
   { id: "school-stage-address", title: "School stage address" },
+  { id: "student-art-display", title: "Student art and craft display" },
+  { id: "garba-celebration", title: "Garba celebration" },
+  { id: "student-dance-reel", title: "Student dance performance" },
   { id: "campus-group-formation", title: "Courtyard group formation" },
 ] as const;
 
