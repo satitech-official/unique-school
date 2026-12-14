@@ -43,7 +43,7 @@ export default function FacultyExperience() {
       <section className="faculty-stages" aria-labelledby="faculty-stages-title">
         <div className="faculty-wrap">
           <h2 id="faculty-stages-title">Teaching across school years</h2>
-          <p>Our teachers use digital smart boards, guided practice and hands-on activities to help students participate and understand what they learn.</p>
+          <p>Our 29 teachers use digital smart boards, guided practice and hands-on activities to help students participate and understand what they learn.</p>
           <div className="faculty-stage-grid">
             {teachingStages.map(({ title, grades, description }) => (
               <article key={title}>

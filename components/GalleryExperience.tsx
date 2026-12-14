@@ -4,6 +4,10 @@ import {useCallback,useEffect,useMemo,useState} from "react";
 
 type Photo={id:string;title:string;category:string;image:string;note:string;aspect:"wide"|"tall"|"normal"};
 const photos: Photo[] = [
+  {"id":"republic-day-stage","title":"Republic Day stage programme","category":"Events","image":"/school-media/gallery/republic-day-stage.webp","note":"Students gathered on the decorated Republic Day stage","aspect":"normal"},
+  {"id":"school-inauguration","title":"Ribbon-cutting ceremony","category":"Events","image":"/school-media/gallery/school-inauguration.webp","note":"School community gathered for a ribbon-cutting ceremony","aspect":"normal"},
+  {"id":"ceremony-address","title":"School ceremony address","category":"Events","image":"/school-media/gallery/ceremony-address.webp","note":"A speaker at the podium during a school ceremony","aspect":"normal"},
+  {"id":"student-recognition","title":"Student ceremony","category":"Events","image":"/school-media/gallery/student-recognition.webp","note":"Students wearing sashes pose together on the school stage","aspect":"normal"},
   {"id":"morning-assembly","title":"Morning assembly","category":"Student Life","image":"/school-media/gallery/morning-assembly.webp","note":"Students standing in rows during assembly in the school courtyard","aspect":"normal"},
   {"id":"tricolour-dance","title":"Tricolour dance performance","category":"Events","image":"/school-media/gallery/tricolour-dance.webp","note":"Students performing a dance on the school stage","aspect":"normal"},
   {"id":"cultural-costumes","title":"Cultural programme","category":"Events","image":"/school-media/gallery/cultural-costumes.webp","note":"Students in traditional costumes on stage","aspect":"normal"},
