@@ -26,6 +26,19 @@ const teachers = [
   {"name":"Santoshi Gawande","designation":"PPRT","subject":"All subjects","qualification":"B.A.","experience":8,"portrait":"santoshi-gawande"},
 ] as const;
 
+const postgraduateTeachers = [
+  ["Kanishka Mahale",""],
+  ["Palak Pawar",""],
+  ["Mrs. Laxmi Zarbade",""],
+  ["Deepika Sharma",""],
+  ["Kanta Dhote",""],
+  ["Rohit Kahar","Economics"],
+  ["Nisha Gayakwad","Biology"],
+  ["Vijay Pawar","Physics"],
+  ["Nishant Dani","Chemistry"],
+  ["Suraj Mandre","Accountancy"],
+] as const;
+
 const teachingStages = [
   {
     title: "Early years",
@@ -100,12 +113,22 @@ export default function FacultyExperience() {
             <p className="faculty-eyebrow">Coordinator</p>
             <h3>Pushpluta Dongre</h3>
           </article>
+          <article>
+            <p className="faculty-eyebrow">Receptionist</p>
+            <h3>Pooja Dadore</h3>
+          </article>
         </div>
       </section>
 
       <section className="faculty-wrap faculty-leadership" id="teacher-profiles" aria-labelledby="teacher-profiles-title">
         <h2 id="teacher-profiles-title">Teacher profiles</h2>
         <div className="faculty-stage-grid">
+          {postgraduateTeachers.map(([name, subject]) => (
+            <article key={name}>
+              <p className="faculty-eyebrow">Postgraduate Teacher (PGT){subject ? ` · ${subject}` : ""}</p>
+              <h3>{name}</h3>
+            </article>
+          ))}
           {teachers.map(({ name, designation, subject, qualification, experience, portrait }) => (
             <article key={name}>
               {portrait && (
