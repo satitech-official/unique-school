@@ -16,6 +16,8 @@ const committeeMembers = [
   { name: "Mr. Sanjay Balapure", role: "Director", image: "director-portrait", width: 1280, height: 853 },
   { name: "Mr. Nirgun Deshmukh", role: "Treasurer", image: "nirgun-deshmukh", width: 853, height: 1280 },
   { name: "Mr. Krishna Khashdev", role: "Samiti Member · Principal, VVM College", image: "krishna-khashdev", width: 381, height: 492 },
+  { name: "", role: "Samiti Member", image: "samiti-member-a", width: 440, height: 480 },
+  { name: "", role: "Samiti Member", image: "samiti-member-b", width: 440, height: 480 },
 ] as const;
 
 export function SchoolCommittee() {
@@ -24,11 +26,11 @@ export function SchoolCommittee() {
       <h2 id="school-samiti-title">School Management Committee (Samiti)</h2>
       <div className="school-leadership-grid">
         {committeeMembers.map(({ name, role, image, width, height }) => (
-          <figure className="school-leadership-card" key={name}>
+          <figure className="school-leadership-card" key={image}>
             <img src={`/school-media/campus/${image}.webp`} alt="" width={width} height={height} loading="lazy" />
             <figcaption>
-              <p>{role}</p>
-              <h3>{name}</h3>
+              {name && <p>{role}</p>}
+              <h3>{name || role}</h3>
             </figcaption>
           </figure>
         ))}
