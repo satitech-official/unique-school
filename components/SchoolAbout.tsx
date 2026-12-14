@@ -22,6 +22,18 @@ export default function SchoolAbout() {
       </dl>
       <h2>School leadership</h2>
       <SchoolLeadership />
+      <section id="principals-welcome" aria-labelledby="principals-welcome-title">
+        <h2 id="principals-welcome-title">Principal’s welcome</h2>
+        <div className="school-details-grid">
+          <article>
+            <h3>Welcome to Unique Higher Secondary Public School</h3>
+            <p>At Unique Higher Secondary Public School, we believe that education is the key to a brighter future. Our aim is to provide a safe, friendly, and encouraging environment where every student gets the opportunity to learn, grow, explore their talents, and develop a love for learning.</p>
+            <p>Along with academic excellence, we focus on teaching strong values, building confidence, encouraging creativity, and developing a sense of responsibility in our students.</p>
+            <p>Thank you for placing your trust in us and making us a part of your child’s educational journey.</p>
+            <p><strong>Mrs. Lalita Deshmukh</strong><br />Principal</p>
+          </article>
+        </div>
+      </section>
       <div className="school-details-grid">
         <article>
           <h3>Our vision</h3>

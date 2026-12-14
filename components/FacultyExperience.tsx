@@ -35,9 +35,14 @@ export default function FacultyExperience() {
           <div>
             <p className="faculty-eyebrow">Principal</p>
             <h2 id="faculty-leadership-title">Mrs. Lalita Deshmukh</h2>
-            <a href="/about#school-profile">Meet our school leadership <span aria-hidden="true">→</span></a>
+            <a href="/about#principals-welcome">Read the Principal’s welcome <span aria-hidden="true">→</span></a>
           </div>
         </div>
+      </section>
+
+      <section className="faculty-wrap faculty-leadership" id="school-staff" aria-labelledby="school-staff-title">
+        <h2 id="school-staff-title">Our school staff</h2>
+        <img src="/school-media/gallery/staff-group.webp" alt="Unique School staff together in the decorated school courtyard" width={1536} height={1152} loading="lazy" style={{ width: "100%", height: "auto" }} />
       </section>
 
       <section className="faculty-stages" aria-labelledby="faculty-stages-title">

@@ -4,6 +4,7 @@ import {useCallback,useEffect,useMemo,useState} from "react";
 
 type Photo={id:string;title:string;category:string;image:string;note:string;aspect:"wide"|"tall"|"normal"};
 const photos: Photo[] = [
+  { id: "staff-group", title: "School staff group photo", category: "Faculty", image: "/school-media/gallery/staff-group.webp", note: "Unique School staff together in the decorated school courtyard", aspect: "wide" },
   {"id":"playground-equipment","title":"School playground equipment","category":"Facilities","note":"Slides and a roundabout in the school playground","aspect":"normal","image":"/school-media/gallery/playground-equipment.webp"},
   {"id":"flag-hoisting","title":"Flag hoisting","category":"Events","note":"Flag-hoisting ceremony in the school courtyard","aspect":"tall","image":"/school-media/gallery/flag-hoisting.webp"},
   {"id":"student-procession","title":"Student procession","category":"Events","note":"Students wearing ceremonial sashes walking in procession","aspect":"tall","image":"/school-media/gallery/student-procession.webp"},
@@ -70,7 +71,7 @@ const photos: Photo[] = [
 const featuredIds = ["morning-assembly", "group-dance", "outdoor-trip-moment", "house-flag-bearers", "heritage-visit", "classroom-writing", "science-lab", "school-front", "digital-lesson", "independence-day-march"];
 const featuredPhotos = featuredIds.flatMap(id => photos.filter(photo => photo.id === id));
 const galleryPhotos = [...featuredPhotos, ...photos.filter(photo => !featuredIds.includes(photo.id))];
-const filters = ["All", "Student Life", "Classroom", "Campus", "Facilities", "Leadership", "Events", "School Trips"];
+const filters = ["All", "Student Life", "Classroom", "Campus", "Facilities", "Leadership", "Events", "School Trips", "Faculty"];
 function GalleryPhoto({ id, alt, priority = false }: { id: string; alt: string; priority?: boolean }) {
   return <img src={id} alt={alt} loading={priority ? "eager" : "lazy"} decoding="async" />;
 }
