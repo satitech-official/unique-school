@@ -73,6 +73,24 @@ export default function FacultyExperience() {
         <img src="/school-media/gallery/staff-group.webp" alt="Unique School staff together in the decorated school courtyard" width={1536} height={1152} loading="lazy" style={{ width: "100%", height: "auto" }} />
       </section>
 
+      <section className="faculty-wrap faculty-leadership" id="administrative-staff" aria-labelledby="administrative-staff-title">
+        <h2 id="administrative-staff-title">Administrative staff</h2>
+        <div className="faculty-stage-grid">
+          <article>
+            <img
+              src="/school-media/faculty/sarita-suryawanshi.webp"
+              alt=""
+              width={810}
+              height={1080}
+              loading="lazy"
+              style={{ display: "block", width: "100%", height: "auto", marginBottom: "1rem" }}
+            />
+            <p className="faculty-eyebrow">Accountant</p>
+            <h3>Sarita Suryawanshi</h3>
+          </article>
+        </div>
+      </section>
+
       <section className="faculty-wrap faculty-leadership" id="teacher-profiles" aria-labelledby="teacher-profiles-title">
         <h2 id="teacher-profiles-title">Teacher profiles</h2>
         <div className="faculty-stage-grid">
