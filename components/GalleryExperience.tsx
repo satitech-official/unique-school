@@ -4,6 +4,15 @@ import {useCallback,useEffect,useMemo,useState} from "react";
 
 type Photo={id:string;title:string;category:string;image:string;note:string;aspect:"wide"|"tall"|"normal"};
 const photos: Photo[] = [
+  {"id":"playground-equipment","title":"School playground equipment","category":"Facilities","note":"Slides and a roundabout in the school playground","aspect":"normal","image":"/school-media/gallery/playground-equipment.webp"},
+  {"id":"flag-hoisting","title":"Flag hoisting","category":"Events","note":"Flag-hoisting ceremony in the school courtyard","aspect":"tall","image":"/school-media/gallery/flag-hoisting.webp"},
+  {"id":"student-procession","title":"Student procession","category":"Events","note":"Students wearing ceremonial sashes walking in procession","aspect":"tall","image":"/school-media/gallery/student-procession.webp"},
+  {"id":"group-dance","title":"Group dance performance","category":"Events","note":"Students performing a group dance at Unique School","aspect":"wide","image":"/school-media/gallery/group-dance.webp"},
+  {"id":"staff-celebration","title":"Staff at a school celebration","category":"Events","note":"Staff members gathered at a school celebration","aspect":"normal","image":"/school-media/gallery/staff-celebration.webp"},
+  {"id":"student-award-ceremony","title":"Student ceremony with school staff","category":"Events","note":"Students wearing sashes with school staff during a ceremony","aspect":"normal","image":"/school-media/gallery/student-award-ceremony.webp"},
+  {"id":"outdoor-trip-moment","title":"Exploring outdoors","category":"School Trips","note":"Students together on a rocky outdoor visit","aspect":"tall","image":"/school-media/gallery/outdoor-trip-moment.webp"},
+  {"id":"rocky-trail-group","title":"Group outing","category":"School Trips","note":"School group gathered on a rocky trail","aspect":"normal","image":"/school-media/gallery/rocky-trail-group.webp"},
+  {"id":"learning-together","title":"Classmates in the courtyard","category":"Student Life","note":"Students holding schoolbooks and bags in the courtyard","aspect":"normal","image":"/school-media/student-life/learning-together.webp"},
   {"id":"republic-day-stage","title":"Republic Day stage programme","category":"Events","image":"/school-media/gallery/republic-day-stage.webp","note":"Students gathered on the decorated Republic Day stage","aspect":"normal"},
   {"id":"school-inauguration","title":"Ribbon-cutting ceremony","category":"Events","image":"/school-media/gallery/school-inauguration.webp","note":"School community gathered for a ribbon-cutting ceremony","aspect":"normal"},
   {"id":"ceremony-address","title":"School ceremony address","category":"Events","image":"/school-media/gallery/ceremony-address.webp","note":"A speaker at the podium during a school ceremony","aspect":"normal"},
@@ -58,7 +67,7 @@ const photos: Photo[] = [
   { id: "courtyard-friends-portrait", title: "Friends in the courtyard", category: "Student Life", image: "/school-media/student-life/courtyard-friends-portrait.webp", note: "Friends in the courtyard at Unique School", aspect: "tall" },
   { id: "student-book-portrait", title: "Students with textbooks", category: "Student Life", image: "/school-media/student-life/student-book-portrait.webp", note: "Students with textbooks at Unique School", aspect: "normal" },
 ];
-const featuredIds = ["morning-assembly", "tricolour-dance", "house-flag-bearers", "heritage-visit", "classroom-writing", "science-lab", "school-front", "digital-lesson", "independence-day-march"];
+const featuredIds = ["morning-assembly", "group-dance", "outdoor-trip-moment", "house-flag-bearers", "heritage-visit", "classroom-writing", "science-lab", "school-front", "digital-lesson", "independence-day-march"];
 const featuredPhotos = featuredIds.flatMap(id => photos.filter(photo => photo.id === id));
 const galleryPhotos = [...featuredPhotos, ...photos.filter(photo => !featuredIds.includes(photo.id))];
 const filters = ["All", "Student Life", "Classroom", "Campus", "Facilities", "Leadership", "Events", "School Trips"];
@@ -88,8 +97,8 @@ export default function GalleryExperience(){
     </div>
    </div>
    <figure className="ug-cover">
-    <img src="/school-media/student-life/learning-together.webp" alt="Unique School students with books in the school courtyard" fetchPriority="high" />
-    <figcaption>Students in the school courtyard</figcaption>
+    <img src="/school-media/gallery/stage-group.webp" alt="Unique School student performers on the decorated school stage" fetchPriority="high" />
+    <figcaption>Student performers at Unique School</figcaption>
    </figure>
   </div>
  </section>

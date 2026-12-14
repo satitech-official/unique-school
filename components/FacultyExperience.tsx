@@ -20,7 +20,7 @@ export default function FacultyExperience() {
   return (
     <main className="faculty-page">
       <section className="faculty-hero">
-        <img src="/school-media/campus/digital-lesson.webp" alt="" fetchPriority="high" />
+        <img src="/school-media/gallery/staff-celebration.webp" alt="" fetchPriority="high" />
         <div className="faculty-wrap">
           <p className="faculty-eyebrow">Unique Higher Secondary School</p>
           <h1>Our faculty</h1>
