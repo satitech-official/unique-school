@@ -36,6 +36,7 @@ const postgraduateTeachers = [
   ["Nisha Gayakwad","Biology"],
   ["Vijay Pawar","Physics"],
   ["Nishant Dani","Chemistry"],
+  ["Nishanshu Khandagre","Mathematics"],
   ["Suraj Mandre","Accountancy"],
 ] as const;
 
@@ -116,6 +117,10 @@ export default function FacultyExperience() {
           <article>
             <p className="faculty-eyebrow">Receptionist</p>
             <h3>Pooja Dadore</h3>
+          </article>
+          <article>
+            <p className="faculty-eyebrow">Transport Manager</p>
+            <h3>Pankaj Parihar</h3>
           </article>
         </div>
       </section>
