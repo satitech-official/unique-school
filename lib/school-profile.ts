@@ -14,6 +14,12 @@ export const schoolVideos = [
   { id: "school-parade", title: "School parade" },
   { id: "house-march", title: "School house march" },
   { id: "rangoli-display", title: "Rangoli displays" },
+  { id: "school-picnic", title: "School picnic highlights" },
+  { id: "exhibition-opening", title: "Exhibition opening" },
+  { id: "ceremonial-lamp-lighting", title: "Ceremonial lamp lighting" },
+  { id: "students-campus-procession", title: "Students’ campus procession" },
+  { id: "school-stage-address", title: "School stage address" },
+  { id: "campus-group-formation", title: "Courtyard group formation" },
 ] as const;
 
 export const learningHighlights = [
