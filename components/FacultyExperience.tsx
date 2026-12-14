@@ -1,3 +1,31 @@
+const teacherDesignations = {
+  PRT: "Part-time Teacher (PRT)",
+  TGT: "Trained Graduate Teacher (TGT)",
+  "TGT Coordinator": "Trained Graduate Teacher and Coordinator",
+  PPRT: "Pre-Primary Teacher (PPRT)",
+} as const;
+
+const teachers = [
+  {"name":"Mr. Nawalkishor Harode","designation":"PRT","subject":"","qualification":"B.Sc. (Mathematics), D.Ed.","experience":4,"portrait":"nawalkishor-harode"},
+  {"name":"Kanchan Gayakwad","designation":"PRT","subject":"Mathematics","qualification":"M.Sc. (Mathematics)","experience":6,"portrait":"kanchan-gayakwad"},
+  {"name":"Vaishali Gangare","designation":"PRT","subject":"","qualification":"M.Sc. (Mathematical Science)","experience":2,"portrait":"vaishali-gangare"},
+  {"name":"Ishita Pawar","designation":"PRT","subject":"","qualification":"B.Sc. (Industrial Chemistry), B.Ed.","experience":1,"portrait":""},
+  {"name":"Madhuri Ghodki","designation":"PRT","subject":"","qualification":"M.Sc. (Zoology), B.Ed., PGDCA","experience":9,"portrait":"madhuri-ghodki"},
+  {"name":"Sweta Dounde","designation":"PRT","subject":"English","qualification":"M.A. (English), B.Ed.","experience":10,"portrait":"sweta-dounde"},
+  {"name":"Dr. Preetibala Rathore","designation":"PRT","subject":"Home Science","qualification":"Ph.D., B.Ed., PGDCA","experience":9,"portrait":"preetibala-rathore"},
+  {"name":"Lavantika Shete","designation":"PRT","subject":"Science","qualification":"B.Sc. (Biology), PGDCA, B.Ed.","experience":12,"portrait":"lavantika-shete"},
+  {"name":"Mrs. Kavita Dhote","designation":"TGT Coordinator","subject":"Social Science (Classes 6–8)","qualification":"B.Sc., B.Ed., M.A., PGDCA","experience":15,"portrait":"kavita-dhote"},
+  {"name":"Mrs. Neelima Bais","designation":"TGT","subject":"Science (Classes 6–8)","qualification":"B.Sc., D.El.Ed.","experience":15,"portrait":"neelima-bais"},
+  {"name":"Tanisha Yadav","designation":"TGT","subject":"English","qualification":"B.Sc., B.Ed.","experience":3,"portrait":"tanisha-yadav"},
+  {"name":"Mrs. Sushma Rani Verma","designation":"TGT","subject":"Hindi","qualification":"B.H.Sc., B.Ed., M.A. (Hindi Literature)","experience":10,"portrait":"sushma-rani-verma"},
+  {"name":"Akanksha Pawar","designation":"TGT","subject":"Mathematics","qualification":"B.Sc. (Computer Science), B.Ed., M.Sc. (Computer Science)","experience":4,"portrait":"akanksha-pawar"},
+  {"name":"Pooja Dhote","designation":"PPRT","subject":"English, EVS","qualification":"BCA, D.Ed.","experience":10,"portrait":"pooja-dhote"},
+  {"name":"Archana Sable","designation":"PPRT","subject":"Hindi, Mathematics","qualification":"B.A.","experience":8,"portrait":"archana-sable"},
+  {"name":"Sangeeta Verma","designation":"PPRT","subject":"Hindi, Mathematics","qualification":"M.A., M.Phil. (Sociology)","experience":8,"portrait":"sangeeta-verma"},
+  {"name":"Swarna Rane","designation":"PPRT","subject":"English, EVS","qualification":"B.Sc., D.Ed.","experience":10,"portrait":"swarna-rane"},
+  {"name":"Santoshi Gawande","designation":"PPRT","subject":"All subjects","qualification":"B.A.","experience":8,"portrait":"santoshi-gawande"},
+] as const;
+
 const teachingStages = [
   {
     title: "Early years",
@@ -43,6 +71,29 @@ export default function FacultyExperience() {
       <section className="faculty-wrap faculty-leadership" id="school-staff" aria-labelledby="school-staff-title">
         <h2 id="school-staff-title">Our school staff</h2>
         <img src="/school-media/gallery/staff-group.webp" alt="Unique School staff together in the decorated school courtyard" width={1536} height={1152} loading="lazy" style={{ width: "100%", height: "auto" }} />
+      </section>
+
+      <section className="faculty-wrap faculty-leadership" id="teacher-profiles" aria-labelledby="teacher-profiles-title">
+        <h2 id="teacher-profiles-title">Teacher profiles</h2>
+        <div className="faculty-stage-grid">
+          {teachers.map(({ name, designation, subject, qualification, experience, portrait }) => (
+            <article key={name}>
+              {portrait && (
+                <img
+                  src={`/school-media/faculty/${portrait}.webp`}
+                  alt=""
+                  loading="lazy"
+                  style={{ display: "block", width: "100%", aspectRatio: "4 / 3", objectFit: "cover", objectPosition: "center top", marginBottom: "1rem" }}
+                />
+              )}
+              <p className="faculty-eyebrow">{teacherDesignations[designation]}</p>
+              <h3>{name}</h3>
+              {subject && <p><strong>Subject</strong> {subject}</p>}
+              <p><strong>Qualifications</strong> {qualification}</p>
+              <p>{experience} {experience === 1 ? "year" : "years"} of teaching experience</p>
+            </article>
+          ))}
+        </div>
       </section>
 
       <section className="faculty-stages" aria-labelledby="faculty-stages-title">
