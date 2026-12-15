@@ -26,19 +26,19 @@ const teachers = [
   {"name":"Santoshi Gawande","designation":"PPRT","subject":"All subjects","qualification":"B.A.","experience":8,"portrait":"santoshi-gawande"},
 ] as const;
 
-const postgraduateTeachers = [
-  ["Kanishka Mahale",""],
-  ["Palak Pawar",""],
+const postgraduateTeachers: ReadonlyArray<readonly [name: string, subject: string, portrait?: string]> = [
+  ["Kanishka Mahale","","kanishka-mahale"],
+  ["Palak Pawar","","palak-pawar"],
   ["Mrs. Laxmi Zarbade",""],
   ["Deepika Sharma",""],
   ["Kanta Dhote",""],
-  ["Rohit Kahar","Economics"],
+  ["Rohit Kahar","Economics","rohit-kahar"],
   ["Nisha Gayakwad","Biology"],
-  ["Vijay Pawar","Physics"],
+  ["Vijay Pawar","Physics","vijay-pawar"],
   ["Nishant Dani","Chemistry"],
   ["Nishanshu Khandagre","Mathematics"],
-  ["Suraj Mandre","Accountancy"],
-] as const;
+  ["Suraj Kumar Mandre","Accountancy","suraj-kumar-mandre"],
+];
 
 const teachingStages = [
   {
@@ -57,6 +57,17 @@ const teachingStages = [
     description: "Subject teachers help students deepen their understanding, develop independent study habits and prepare for assessments.",
   },
 ];
+
+function StaffPortrait({ portrait }: { portrait: string }) {
+  return (
+    <img
+      src={`/school-media/faculty/${portrait}.webp`}
+      alt=""
+      loading="lazy"
+      style={{ display: "block", width: "100%", aspectRatio: "4 / 3", objectFit: "cover", objectPosition: "center top", marginTop: "1rem" }}
+    />
+  );
+}
 
 export default function FacultyExperience() {
   return (
@@ -117,6 +128,7 @@ export default function FacultyExperience() {
           <article>
             <p className="faculty-eyebrow">Receptionist</p>
             <h3>Pooja Dadore</h3>
+            <StaffPortrait portrait="pooja-dadore" />
           </article>
           <article>
             <p className="faculty-eyebrow">Transport Manager</p>
@@ -128,10 +140,11 @@ export default function FacultyExperience() {
       <section className="faculty-wrap faculty-leadership" id="teacher-profiles" aria-labelledby="teacher-profiles-title">
         <h2 id="teacher-profiles-title">Teacher profiles</h2>
         <div className="faculty-stage-grid">
-          {postgraduateTeachers.map(([name, subject]) => (
+          {postgraduateTeachers.map(([name, subject, portrait]) => (
             <article key={name}>
               <p className="faculty-eyebrow">Postgraduate Teacher (PGT){subject ? ` · ${subject}` : ""}</p>
               <h3>{name}</h3>
+              {portrait && <StaffPortrait portrait={portrait} />}
             </article>
           ))}
           {teachers.map(({ name, designation, subject, qualification, experience, portrait }) => (
