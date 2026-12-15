@@ -103,10 +103,10 @@ export default function FacultyExperience() {
         <div className="faculty-stage-grid">
           <article>
             <img
-              src="/school-media/faculty/sarita-suryawanshi.webp"
+              src="/school-media/faculty/sarita-suryawanshi-portrait.webp"
               alt=""
-              width={810}
-              height={1080}
+              width={1109}
+              height={1200}
               loading="lazy"
               style={{ display: "block", width: "100%", height: "auto", marginBottom: "1rem" }}
             />
