@@ -364,3 +364,63 @@
     gap: 1.5rem;
   }
 }
+
+/* Keep the first line of public hero copy close to the navigation. */
+.site {
+  --public-hero-top: clamp(2rem, 5vw, 4.5rem);
+}
+
+.site .video-hero {
+  height: auto;
+  min-height: clamp(31rem, 70svh, 46rem);
+}
+
+.site .home-hero-copy {
+  position: relative;
+  inset: auto;
+  transform: none;
+  width: min(90%, 850px);
+  max-width: none;
+  margin-inline: 5vw;
+  padding-block: var(--public-hero-top) 6rem;
+}
+
+.site .page-hero {
+  min-height: 0;
+  padding-block-start: var(--public-hero-top);
+}
+
+.site .about-hero-enhanced {
+  justify-content: flex-start !important;
+  min-height: 0 !important;
+  padding-top: var(--public-hero-top) !important;
+}
+
+.site :is(.academic-hero, .adm-hero, .ul-hero, .sp-hero, .fac-hero, .ug-hero, .faculty-hero, .uc-hero) {
+  min-height: 0;
+  align-items: start;
+}
+
+.site :is(.academic-hero-copy, .adm-hero-grid, .ul-hero-content, .sp-hero-inner, .fac-hero-inner, .ug-hero-grid, .uc-hero-inner) {
+  padding-block-start: var(--public-hero-top);
+}
+
+.site :is(.faq-hero, .faculty-hero) {
+  min-height: 0;
+  padding-block-start: var(--public-hero-top);
+}
+
+.site .ug-hero-grid,
+.site .faq-hero-split {
+  align-items: start;
+}
+
+@media (max-width: 760px) {
+  .site {
+    --public-hero-top: clamp(1.5rem, 6vw, 2.5rem);
+  }
+
+  .site .video-hero {
+    min-height: 29rem;
+  }
+}
