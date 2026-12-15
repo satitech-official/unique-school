@@ -64,7 +64,7 @@ function StaffPortrait({ portrait }: { portrait: string }) {
       src={`/school-media/faculty/${portrait}.webp`}
       alt=""
       loading="lazy"
-      style={{ display: "block", width: "100%", aspectRatio: "4 / 3", objectFit: "cover", objectPosition: "center top", marginTop: "1rem" }}
+      style={{ display: "block", width: "100%", aspectRatio: portrait === "suraj-kumar-mandre" ? "3 / 4" : "4 / 3", objectFit: "cover", objectPosition: "center top", marginBottom: "1rem" }}
     />
   );
 }
@@ -125,12 +125,12 @@ export default function FacultyExperience() {
               style={{ display: "block", width: "100%", height: "auto", marginBottom: "1rem" }}
             />
             <p className="faculty-eyebrow">Coordinator</p>
-            <h3>Pushpluta Dongre</h3>
+            <h3>Pushplat Dongre</h3>
           </article>
           <article>
+            <StaffPortrait portrait="pooja-dadore" />
             <p className="faculty-eyebrow">Receptionist</p>
             <h3>Pooja Dadore</h3>
-            <StaffPortrait portrait="pooja-dadore" />
           </article>
           <article>
             <p className="faculty-eyebrow">Transport Manager</p>
@@ -144,9 +144,9 @@ export default function FacultyExperience() {
         <div className="faculty-stage-grid">
           {postgraduateTeachers.map(([name, subject, portrait]) => (
             <article key={name}>
+              {portrait && <StaffPortrait portrait={portrait} />}
               <p className="faculty-eyebrow">Postgraduate Teacher (PGT){subject ? ` · ${subject}` : ""}</p>
               <h3>{name}</h3>
-              {portrait && <StaffPortrait portrait={portrait} />}
             </article>
           ))}
           {teachers.map(({ name, designation, subject, qualification, experience, portrait }) => (
