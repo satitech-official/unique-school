@@ -16,7 +16,6 @@ const committeeMembers = [
   { name: "Mr. Sanjay Balapure", role: "Director", image: "director-portrait", width: 1280, height: 853 },
   { name: "Mr. Nirgun Deshmukh", role: "Treasurer", image: "nirgun-deshmukh", width: 853, height: 1280 },
   { name: "Mr. Krishna Khashdev", role: "Samiti Member · Principal, VVM College", image: "krishna-khashdev", width: 381, height: 492 },
-  { name: "", role: "Samiti Member", image: "samiti-member-a", width: 440, height: 480 },
   { name: "Mr. Vijay Sable", role: "Samiti Member", image: "samiti-member-b", width: 440, height: 480 },
 ] as const;
 
