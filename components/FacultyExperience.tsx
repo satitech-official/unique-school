@@ -36,7 +36,6 @@ const postgraduateTeachers: ReadonlyArray<readonly [name: string, subject: strin
   ["Nisha Gayakwad / Dongre","Biology","nisha-gayakwad-dongre"],
   ["Vijay Pawar","Physics","vijay-pawar"],
   ["Nishant Dani","Chemistry"],
-  ["Nishanshu Khandagre","Mathematics"],
   ["Suraj Kumar Mandre","Accountancy","suraj-kumar-mandre"],
 ];
 
@@ -161,7 +160,7 @@ export default function FacultyExperience() {
       <section className="faculty-stages" aria-labelledby="faculty-stages-title">
         <div className="faculty-wrap">
           <h2 id="faculty-stages-title">Teaching across school years</h2>
-          <p>Our 29 teachers use digital smart boards, guided practice and hands-on activities to help students participate and understand what they learn.</p>
+          <p>Our 32 teachers use digital smart boards, guided practice and hands-on activities to help students participate and understand what they learn.</p>
           <div className="faculty-stage-grid">
             {teachingStages.map(({ title, grades, description }) => (
               <article key={title}>

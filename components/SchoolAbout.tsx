@@ -16,9 +16,9 @@ export default function SchoolAbout() {
         <div><dt>Board</dt><dd>Madhya Pradesh State Board</dd></div>
         <div><dt>Teaching medium</dt><dd>English</dd></div>
         <div><dt>Classes offered</dt><dd>Nursery to Class 12</dd></div>
-        <div><dt>Location</dt><dd>Sadar, Betul, Madhya Pradesh</dd></div>
+        <div><dt>Location</dt><dd>Sadar, Betul, Madhya Pradesh 460001</dd></div>
         <div><dt>Enrolled students</dt><dd>916</dd></div>
-        <div><dt>Total teachers</dt><dd>29</dd></div>
+        <div><dt>Total teachers</dt><dd>32</dd></div>
       </dl>
       <SchoolCommittee />
       <div className="school-details-grid">
