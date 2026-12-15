@@ -63,7 +63,7 @@ function StaffPortrait({ portrait }: { portrait: string }) {
       src={`/school-media/faculty/${portrait}.webp`}
       alt=""
       loading="lazy"
-      style={{ display: "block", width: "100%", aspectRatio: portrait === "suraj-kumar-mandre" ? "3 / 4" : "4 / 3", objectFit: "cover", objectPosition: "center top", marginBottom: "1rem" }}
+      className="faculty-staff-portrait"
     />
   );
 }
@@ -92,26 +92,12 @@ export default function FacultyExperience() {
         <h2 id="administrative-staff-title">Administrative staff</h2>
         <div className="faculty-stage-grid">
           <article>
-            <img
-              src="/school-media/faculty/sarita-suryawanshi-portrait.webp"
-              alt=""
-              width={1109}
-              height={1200}
-              loading="lazy"
-              style={{ display: "block", width: "100%", height: "auto", marginBottom: "1rem" }}
-            />
+            <StaffPortrait portrait="sarita-suryawanshi-portrait" />
             <p className="faculty-eyebrow">Accountant</p>
             <h3>Sarita Suryawanshi</h3>
           </article>
           <article>
-            <img
-              src="/school-media/faculty/pushplata-dongre-portrait.webp"
-              alt=""
-              width={403}
-              height={538}
-              loading="lazy"
-              style={{ display: "block", width: "100%", height: "auto", marginBottom: "1rem" }}
-            />
+            <StaffPortrait portrait="pushplata-dongre-portrait" />
             <p className="faculty-eyebrow">Coordinator</p>
             <h3>Pushplata Dongre</h3>
           </article>
@@ -139,14 +125,7 @@ export default function FacultyExperience() {
           ))}
           {teachers.map(({ name, designation, subject, qualification, experience, portrait }) => (
             <article key={name}>
-              {portrait && (
-                <img
-                  src={`/school-media/faculty/${portrait}.webp`}
-                  alt=""
-                  loading="lazy"
-                  style={{ display: "block", width: "100%", aspectRatio: "4 / 3", objectFit: "cover", objectPosition: "center top", marginBottom: "1rem" }}
-                />
-              )}
+              {portrait && <StaffPortrait portrait={portrait} />}
               <p className="faculty-eyebrow">{teacherDesignations[designation]}</p>
               <h3>{name}</h3>
               {subject && <p><strong>Subject</strong> {subject}</p>}

@@ -424,3 +424,12 @@
     min-height: 29rem;
   }
 }
+
+.faculty-staff-portrait {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  margin-bottom: 1rem;
+}
