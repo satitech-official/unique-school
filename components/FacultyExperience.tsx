@@ -29,7 +29,7 @@ const teachers = [
 const postgraduateTeachers: ReadonlyArray<readonly [name: string, subject: string, portrait?: string]> = [
   ["Kanishka Mahale","","kanishka-mahale"],
   ["Palak Pawar","","palak-pawar"],
-  ["Mrs. Laxmi Zarbade",""],
+  ["Mrs. Laxmi Jharbade","","laxmi-jharbade"],
   ["Deepika Sharma",""],
   ["Kanta Dhote",""],
   ["Rohit Kahar","Economics","rohit-kahar"],
