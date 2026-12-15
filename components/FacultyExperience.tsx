@@ -95,7 +95,9 @@ export default function FacultyExperience() {
 
       <section className="faculty-wrap faculty-leadership" id="school-staff" aria-labelledby="school-staff-title">
         <h2 id="school-staff-title">Our school staff</h2>
-        <img src="/school-media/gallery/staff-group.webp" alt="Unique School staff together in the decorated school courtyard" width={1536} height={1152} loading="lazy" style={{ width: "100%", height: "auto" }} />
+        <img src="/school-media/gallery/staff-celebration.webp" alt="Unique School staff in front of the school event backdrop" width={1600} height={1200} loading="lazy" style={{ display: "block", width: "100%", height: "auto" }} />
+        <img src="/school-media/gallery/staff-courtyard-event.webp" alt="School staff in front of a decorated courtyard stage" width={1536} height={1152} loading="lazy" style={{ display: "block", width: "100%", height: "auto", marginTop: "1rem" }} />
+        <img src="/school-media/gallery/staff-ganesh-celebration.webp" alt="School staff at a Ganesh celebration" width={1536} height={695} loading="lazy" style={{ display: "block", width: "100%", height: "auto", marginTop: "1rem" }} />
       </section>
 
       <section className="faculty-wrap faculty-leadership" id="administrative-staff" aria-labelledby="administrative-staff-title">
