@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import SectionMotion from "../components/SectionMotion";
 import "./globals.css";
 import "./school-content.css";
 
@@ -12,5 +13,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) {
-  return <html lang="en"><head><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossOrigin="anonymous"/></head><body>{children}</body></html>;
+  return <html lang="en"><head><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossOrigin="anonymous"/></head><body>{children}<SectionMotion /></body></html>;
 }
