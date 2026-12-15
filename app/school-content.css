@@ -433,3 +433,117 @@
   object-position: center top;
   margin-bottom: 1rem;
 }
+
+/* Allow existing layouts to reflow without changing their wide-screen design. */
+@media (max-width: 1100px) {
+  .site :is(.academic-tabs, .adm-form-tabs, .sp-filters, .fac-filters, .ug-filters, .uc-topic-list) {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .site :is(.academic-tabs, .sp-filters, .fac-filters, .ug-filters) button {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .site :is(.academic-tab-body, .adm-form-layout, .adm-docs-grid, .fac-explorer-bottom, .faq-columns, .uc-form-grid, .school-details-grid, .school-video-grid) > * {
+    min-width: 0;
+  }
+
+  .site :is(.adm-form-wrap, .uc-form-card, .faq-search-band, .ug-sort) :is(input, select, textarea) {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .site :is(.faculty-stage-grid, .school-leadership-grid, .uc-method-grid, .faq-sidebar) :is(h3, p, button, a) {
+    overflow-wrap: anywhere;
+  }
+
+  .unique-erp :is(.ue-app, .ue-table-scroll, .ue-table-tools) {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .unique-erp .ue-table-scroll {
+    overflow-x: auto;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .site :is(.academic-gallery, .adm-gallery, .sp-gallery-grid, .fac-photo-grid, .faculty-stage-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .site .premium-header .mega-nav.open {
+    max-height: calc(100dvh - 7rem);
+  }
+
+  .site :is(.home-hero-copy > div, .home-links, .academic-actions, .adm-hero-actions, .ul-hero-actions, .sp-actions, .fac-buttons, .ug-hero-buttons, .uc-hero-buttons, .uc-visit-buttons) {
+    flex-wrap: wrap;
+  }
+
+  .site :is(.home-hero-copy, .admission-feature, .academic-page, .admissions-page, .unique-life, .sp-page, .fac-page, .ug-gallery, .faq-page, .uc-page) :is(a, button) {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .site :is(.home-hero-copy a, .adm-hero-actions a, .sp-actions a, .fac-buttons a, .ug-hero-buttons a, .uc-hero-buttons a) {
+    white-space: normal;
+  }
+
+  .site :is(.school-details, .faculty-page, .faq-page, .adm-form-wrap, .uc-form-card) :is(input, select, textarea) {
+    font-size: max(16px, 1em);
+  }
+
+  .site :is(.academic-image-feature, .adm-years-grid, .adm-docs, .adm-form-layout, .ul-spotlight-grid, .sp-safety-grid, .fac-intro, .fac-explorer-bottom, .faq-cta-grid, .uc-welcome, .uc-visit-grid) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site :is(.adm-years-photo, .ul-spotlight-photo, .sp-training-photo, .fac-explorer-photo, .fac-active-image, .ug-feature-image, .uc-map-frame) {
+    height: clamp(15rem, 58vw, 23rem);
+  }
+
+  .site .fac-showcase-photo {
+    min-height: clamp(15rem, 58vw, 23rem);
+  }
+
+  .site :is(.fac-lightbox, .ug-lightbox, .sp-lightbox) img {
+    max-height: 62dvh;
+    object-fit: contain;
+  }
+
+  .site :is(.fac-lightbox, .ug-lightbox, .sp-lightbox) {
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .site :is(.about-bento, .academic-tab-body, .adm-docs-grid, .adm-info-pair, .ul-moment-grid, .ul-gallery-grid, .sp-games, .fac-support-grid, .school-video-grid, .faculty-stage-grid, .uc-form-grid) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site .school-video-grid .school-video {
+    width: 100%;
+  }
+
+  .site :is(.faq-qa-list article, .uc-form-card, .adm-form-wrap form) {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .site :is(.faq-sidebar, .fac-explorer-menu) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site .premium-footer .footer-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .unique-erp :is(.ue-metrics, .ue-role-chips) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
