@@ -14,6 +14,7 @@ export default function SchoolLeadership() {
 
 const committeeMembers = [
   { name: "Mr. Sanjay Balapure", role: "Director", image: "director-portrait", width: 1280, height: 853 },
+  { name: "Mr. Kamlesh Gadekar", role: "Secretary", image: "kamlesh-gadekar", width: 720, height: 920 },
   { name: "Mr. Nirgun Deshmukh", role: "Treasurer", image: "nirgun-deshmukh", width: 853, height: 1280 },
   { name: "Mr. Krishna Khashdev", role: "Samiti Member · Principal, VVM College", image: "krishna-khashdev", width: 381, height: 492 },
   { name: "Mr. Vijay Sable", role: "Samiti Member", image: "samiti-member-b", width: 440, height: 480 },
