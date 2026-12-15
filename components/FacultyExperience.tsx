@@ -77,19 +77,8 @@ export default function FacultyExperience() {
         <div className="faculty-wrap">
           <p className="faculty-eyebrow">Unique Higher Secondary School</p>
           <h1>Our faculty</h1>
-          <p>Meet the principal and explore English-medium teaching from Nursery to Class 12 under the Madhya Pradesh State Board.</p>
-          <a href="#faculty-leadership" className="gold-button">Meet the principal</a>
-        </div>
-      </section>
-
-      <section className="faculty-wrap faculty-leadership" id="faculty-leadership" aria-labelledby="faculty-leadership-title">
-        <div className="faculty-principal-card">
-          <img src="/school-media/campus/principal-portrait.webp" alt="" width={960} height={1280} loading="lazy" />
-          <div>
-            <p className="faculty-eyebrow">Principal</p>
-            <h2 id="faculty-leadership-title">Mrs. Lalita Deshmukh</h2>
-            <a href="/about#principals-welcome">Read the Principal’s welcome <span aria-hidden="true">→</span></a>
-          </div>
+          <p>Meet our staff and explore English-medium teaching from Nursery to Class 12 under the Madhya Pradesh State Board.</p>
+          <a href="#teacher-profiles" className="gold-button">Meet our teachers</a>
         </div>
       </section>
 
