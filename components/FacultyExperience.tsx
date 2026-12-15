@@ -31,7 +31,7 @@ const postgraduateTeachers: ReadonlyArray<readonly [name: string, subject: strin
   ["Palak Pawar","","palak-pawar"],
   ["Mrs. Laxmi Jharbade","","laxmi-jharbade"],
   ["Deepika Sharma",""],
-  ["Kanta Dhote",""],
+  ["Kanta Dhote","","kanta-dhote"],
   ["Rohit Kahar","Economics","rohit-kahar"],
   ["Nisha Gayakwad","Biology"],
   ["Vijay Pawar","Physics","vijay-pawar"],
