@@ -106,15 +106,15 @@ export default function FacultyExperience() {
           </article>
           <article>
             <img
-              src="/school-media/faculty/pushpluta-dongre.webp"
+              src="/school-media/faculty/pushplata-dongre-portrait.webp"
               alt=""
-              width={252}
-              height={336}
+              width={403}
+              height={538}
               loading="lazy"
               style={{ display: "block", width: "100%", height: "auto", marginBottom: "1rem" }}
             />
             <p className="faculty-eyebrow">Coordinator</p>
-            <h3>Pushplat Dongre</h3>
+            <h3>Pushplata Dongre</h3>
           </article>
           <article>
             <StaffPortrait portrait="pooja-dadore" />
