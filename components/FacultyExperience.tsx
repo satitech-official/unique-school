@@ -35,7 +35,7 @@ const postgraduateTeachers: ReadonlyArray<readonly [name: string, subject: strin
   ["Rohit Kahar","Economics","rohit-kahar"],
   ["Nisha Gayakwad / Dongre","Biology","nisha-gayakwad-dongre"],
   ["Vijay Pawar","Physics","vijay-pawar"],
-  ["Nishant Dani","Chemistry"],
+  ["Nishant Dani","Chemistry","nishant-dani"],
   ["Suraj Kumar Mandre","Accountancy","suraj-kumar-mandre"],
 ];
 
@@ -106,10 +106,6 @@ export default function FacultyExperience() {
             <p className="faculty-eyebrow">Receptionist</p>
             <h3>Pooja Dadore</h3>
           </article>
-          <article>
-            <p className="faculty-eyebrow">Transport Manager</p>
-            <h3>Pankaj Parihar</h3>
-          </article>
         </div>
       </section>
 
@@ -133,6 +129,17 @@ export default function FacultyExperience() {
               <p>{experience} {experience === 1 ? "year" : "years"} of teaching experience</p>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section className="faculty-wrap faculty-leadership" id="transport-staff" aria-labelledby="transport-staff-title">
+        <h2 id="transport-staff-title">Transport Staff</h2>
+        <div className="faculty-stage-grid">
+          <article>
+            <StaffPortrait portrait="pankaj-parihar" />
+            <p className="faculty-eyebrow">Transport Manager</p>
+            <h3>Pankaj Parihar</h3>
+          </article>
         </div>
       </section>
 
