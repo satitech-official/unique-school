@@ -7,36 +7,36 @@ const teacherDesignations = {
 
 const teachers = [
   {"name":"Mr. Nawalkishor Harode","designation":"PRT","subject":"","qualification":"B.Sc. (Mathematics), D.Ed.","experience":4,"portrait":"nawalkishor-harode"},
-  {"name":"Kanchan Gayakwad","designation":"PRT","subject":"Mathematics","qualification":"M.Sc. (Mathematics)","experience":6,"portrait":"kanchan-gayakwad"},
-  {"name":"Vaishali Gangare","designation":"PRT","subject":"","qualification":"M.Sc. (Mathematical Science)","experience":2,"portrait":"vaishali-gangare"},
-  {"name":"Ishita Pawar","designation":"PRT","subject":"","qualification":"B.Sc. (Industrial Chemistry), B.Ed.","experience":1,"portrait":"ishita-pawar"},
-  {"name":"Madhuri Ghodki","designation":"PRT","subject":"","qualification":"M.Sc. (Zoology), B.Ed., PGDCA","experience":9,"portrait":"madhuri-ghodki"},
-  {"name":"Sweta Dounde","designation":"PRT","subject":"English","qualification":"M.A. (English), B.Ed.","experience":10,"portrait":"sweta-dounde"},
+  {"name":"Ms. Kanchan Gayakwad","designation":"PRT","subject":"Mathematics","qualification":"M.Sc. (Mathematics)","experience":6,"portrait":"kanchan-gayakwad"},
+  {"name":"Ms. Vaishali Gangare","designation":"PRT","subject":"","qualification":"M.Sc. (Mathematical Science)","experience":2,"portrait":"vaishali-gangare"},
+  {"name":"Ms. Ishita Pawar","designation":"PRT","subject":"","qualification":"B.Sc. (Industrial Chemistry), B.Ed.","experience":1,"portrait":"ishita-pawar"},
+  {"name":"Ms. Madhuri Ghodki","designation":"PRT","subject":"","qualification":"M.Sc. (Zoology), B.Ed., PGDCA","experience":9,"portrait":"madhuri-ghodki"},
+  {"name":"Ms. Sweta Dounde","designation":"PRT","subject":"English","qualification":"M.A. (English), B.Ed.","experience":10,"portrait":"sweta-dounde"},
   {"name":"Dr. Preetibala Rathore","designation":"PRT","subject":"Home Science","qualification":"Ph.D., B.Ed., PGDCA","experience":9,"portrait":"preetibala-rathore"},
-  {"name":"Lavantika Shete","designation":"PRT","subject":"Science","qualification":"B.Sc. (Biology), PGDCA, B.Ed.","experience":12,"portrait":"lavantika-shete"},
+  {"name":"Ms. Lavantika Shete","designation":"PRT","subject":"Science","qualification":"B.Sc. (Biology), PGDCA, B.Ed.","experience":12,"portrait":"lavantika-shete"},
   {"name":"Mrs. Kavita Dhote","designation":"TGT Coordinator","subject":"Social Science (Classes 6–8)","qualification":"B.Sc., B.Ed., M.A., PGDCA","experience":15,"portrait":"kavita-dhote"},
   {"name":"Mrs. Neelima Bais","designation":"TGT","subject":"Science (Classes 6–8)","qualification":"B.Sc., D.El.Ed.","experience":15,"portrait":"neelima-bais"},
-  {"name":"Tanisha Yadav","designation":"TGT","subject":"English","qualification":"B.Sc., B.Ed.","experience":3,"portrait":"tanisha-yadav"},
+  {"name":"Ms. Tanisha Yadav","designation":"TGT","subject":"English","qualification":"B.Sc., B.Ed.","experience":3,"portrait":"tanisha-yadav"},
   {"name":"Mrs. Sushma Rani Verma","designation":"TGT","subject":"Hindi","qualification":"B.H.Sc., B.Ed., M.A. (Hindi Literature)","experience":10,"portrait":"sushma-rani-verma"},
-  {"name":"Akanksha Pawar","designation":"TGT","subject":"Mathematics","qualification":"B.Sc. (Computer Science), B.Ed., M.Sc. (Computer Science)","experience":4,"portrait":"akanksha-pawar"},
-  {"name":"Pooja Dhote","designation":"PPRT","subject":"English, EVS","qualification":"BCA, D.Ed.","experience":10,"portrait":"pooja-dhote"},
-  {"name":"Archana Sable","designation":"PPRT","subject":"Hindi, Mathematics","qualification":"B.A.","experience":8,"portrait":"archana-sable"},
-  {"name":"Sangeeta Verma","designation":"PPRT","subject":"Hindi, Mathematics","qualification":"M.A., M.Phil. (Sociology)","experience":8,"portrait":"sangeeta-verma"},
-  {"name":"Swarna Rane","designation":"PPRT","subject":"English, EVS","qualification":"B.Sc., D.Ed.","experience":10,"portrait":"swarna-rane"},
-  {"name":"Santoshi Gawande","designation":"PPRT","subject":"All subjects","qualification":"B.A.","experience":8,"portrait":"santoshi-gawande"},
+  {"name":"Ms. Akanksha Pawar","designation":"TGT","subject":"Mathematics","qualification":"B.Sc. (Computer Science), B.Ed., M.Sc. (Computer Science)","experience":4,"portrait":"akanksha-pawar"},
+  {"name":"Ms. Pooja Dhote","designation":"PPRT","subject":"English, EVS","qualification":"BCA, D.Ed.","experience":10,"portrait":"pooja-dhote"},
+  {"name":"Ms. Archana Sable","designation":"PPRT","subject":"Hindi, Mathematics","qualification":"B.A.","experience":8,"portrait":"archana-sable"},
+  {"name":"Ms. Sangeeta Verma","designation":"PPRT","subject":"Hindi, Mathematics","qualification":"M.A., M.Phil. (Sociology)","experience":8,"portrait":"sangeeta-verma"},
+  {"name":"Ms. Swarna Rane","designation":"PPRT","subject":"English, EVS","qualification":"B.Sc., D.Ed.","experience":10,"portrait":"swarna-rane"},
+  {"name":"Ms. Santoshi Gawande","designation":"PPRT","subject":"All subjects","qualification":"B.A.","experience":8,"portrait":"santoshi-gawande"},
 ] as const;
 
 const postgraduateTeachers: ReadonlyArray<readonly [name: string, subject: string, portrait?: string]> = [
-  ["Kanishka Mahale","","kanishka-mahale"],
-  ["Palak Pawar","","palak-pawar"],
+  ["Ms. Kanishka Mahale","","kanishka-mahale"],
+  ["Ms. Palak Pawar","","palak-pawar"],
   ["Mrs. Laxmi Jharbade","","laxmi-jharbade"],
-  ["Deepika Sharma","","deepika-sharma"],
-  ["Kanta Dhote","","kanta-dhote"],
-  ["Rohit Kahar","Economics","rohit-kahar"],
-  ["Nisha Gayakwad / Dongre","Biology","nisha-gayakwad-dongre"],
-  ["Vijay Pawar","Physics","vijay-pawar"],
-  ["Nishant Dani","Chemistry","nishant-dani"],
-  ["Suraj Kumar Mandre","Accountancy","suraj-kumar-mandre"],
+  ["Ms. Deepika Sharma","","deepika-sharma"],
+  ["Ms. Kanta Dhote","","kanta-dhote"],
+  ["Mr. Rohit Kahar","Economics","rohit-kahar"],
+  ["Ms. Nisha Gayakwad / Dongre","Biology","nisha-gayakwad-dongre"],
+  ["Mr. Vijay Pawar","Physics","vijay-pawar"],
+  ["Mr. Nishant Dani","Chemistry","nishant-dani"],
+  ["Mr. Suraj Kumar Mandre","Accountancy","suraj-kumar-mandre"],
 ];
 
 const teachingStages = [
@@ -84,7 +84,7 @@ export default function FacultyExperience() {
       <section className="faculty-wrap faculty-leadership" id="school-staff" aria-labelledby="school-staff-title">
         <h2 id="school-staff-title">Our school staff</h2>
         <img src="/school-media/gallery/staff-celebration.webp" alt="Unique School staff in front of the school event backdrop" width={1600} height={1200} loading="lazy" style={{ display: "block", width: "100%", height: "auto" }} />
-        <img src="/school-media/gallery/staff-courtyard-event.webp" alt="School staff in front of a decorated courtyard stage" width={1536} height={1152} loading="lazy" style={{ display: "block", width: "100%", height: "auto", marginTop: "1rem" }} />
+        <img src="/school-media/gallery/staff-group-portrait.webp" alt="Unique School staff together in front of the school banner" width={1536} height={708} loading="lazy" style={{ display: "block", width: "100%", height: "auto", marginTop: "1rem" }} />
         <img src="/school-media/gallery/staff-ganesh-celebration.webp" alt="School staff at a Ganesh celebration" width={1536} height={695} loading="lazy" style={{ display: "block", width: "100%", height: "auto", marginTop: "1rem" }} />
       </section>
 
@@ -94,17 +94,17 @@ export default function FacultyExperience() {
           <article>
             <StaffPortrait portrait="sarita-suryawanshi-school-blazer" />
             <p className="faculty-eyebrow">Accountant</p>
-            <h3>Sarita Suryawanshi</h3>
+            <h3>Ms. Sarita Suryawanshi</h3>
           </article>
           <article>
             <StaffPortrait portrait="pushplata-dongre-portrait" />
             <p className="faculty-eyebrow">Coordinator</p>
-            <h3>Pushplata Dongre</h3>
+            <h3>Ms. Pushplata Dongre</h3>
           </article>
           <article>
             <StaffPortrait portrait="pooja-dadore" />
             <p className="faculty-eyebrow">Receptionist</p>
-            <h3>Pooja Dadore</h3>
+            <h3>Ms. Pooja Dadore</h3>
           </article>
         </div>
       </section>
@@ -138,7 +138,7 @@ export default function FacultyExperience() {
           <article>
             <StaffPortrait portrait="pankaj-parihar" />
             <p className="faculty-eyebrow">Transport Manager</p>
-            <h3>Pankaj Parihar</h3>
+            <h3>Mr. Pankaj Parihar</h3>
           </article>
         </div>
       </section>

@@ -1497,4 +1497,34 @@ Object.assign(schoolHindi, {
   "Transport Staff": "परिवहन कर्मचारी"
 });
 
+Object.assign(schoolHindi, {
+  "Unique School staff together in front of the school banner": "विद्यालय के बैनर के सामने यूनिक स्कूल के कर्मचारी",
+  "Ms. Kanchan Gayakwad": "सुश्री कंचन गायकवाड़",
+  "Ms. Vaishali Gangare": "सुश्री वैशाली गंगारे",
+  "Ms. Ishita Pawar": "सुश्री इशिता पवार",
+  "Ms. Madhuri Ghodki": "सुश्री माधुरी घोड़की",
+  "Ms. Sweta Dounde": "सुश्री श्वेता डौंडे",
+  "Ms. Lavantika Shete": "सुश्री लवंतिका शेटे",
+  "Ms. Tanisha Yadav": "सुश्री तनिषा यादव",
+  "Ms. Akanksha Pawar": "सुश्री आकांक्षा पवार",
+  "Ms. Pooja Dhote": "सुश्री पूजा धोटे",
+  "Ms. Archana Sable": "सुश्री अर्चना साबले",
+  "Ms. Sangeeta Verma": "सुश्री संगीता वर्मा",
+  "Ms. Swarna Rane": "सुश्री स्वर्णा राणे",
+  "Ms. Santoshi Gawande": "सुश्री संतोषी गावंडे",
+  "Ms. Kanishka Mahale": "सुश्री कनिष्का महाले",
+  "Ms. Palak Pawar": "सुश्री पलक पवार",
+  "Ms. Deepika Sharma": "सुश्री दीपिका शर्मा",
+  "Ms. Kanta Dhote": "सुश्री कांता धोटे",
+  "Mr. Rohit Kahar": "श्री रोहित कहार",
+  "Ms. Nisha Gayakwad / Dongre": "सुश्री निशा गायकवाड़ / डोंगरे",
+  "Mr. Vijay Pawar": "श्री विजय पवार",
+  "Mr. Nishant Dani": "श्री निशांत दानी",
+  "Mr. Suraj Kumar Mandre": "श्री सूरज कुमार मांडरे",
+  "Ms. Sarita Suryawanshi": "सुश्री सरिता सूर्यवंशी",
+  "Ms. Pushplata Dongre": "सुश्री पुष्पलता डोंगरे",
+  "Ms. Pooja Dadore": "सुश्री पूजा डडोरे",
+  "Mr. Pankaj Parihar": "श्री पंकज परिहार"
+});
+
 const normalisedHindi = new Map(Object.entries(schoolHindi).map(([en, hi]) => [normaliseSchoolText(en), hi]));
