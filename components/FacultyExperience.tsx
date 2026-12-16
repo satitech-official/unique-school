@@ -92,7 +92,7 @@ export default function FacultyExperience() {
         <h2 id="administrative-staff-title">Administrative staff</h2>
         <div className="faculty-stage-grid">
           <article>
-            <StaffPortrait portrait="sarita-suryawanshi-portrait" />
+            <StaffPortrait portrait="sarita-suryawanshi-school-blazer" />
             <p className="faculty-eyebrow">Accountant</p>
             <h3>Sarita Suryawanshi</h3>
           </article>
