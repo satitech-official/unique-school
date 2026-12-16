@@ -4,6 +4,8 @@ import { useEffect } from "react";
 
 const sections = [
   "#content section",
+  "#content section h2",
+  "#content .school-details-grid > article",
   "#content > div:not(:has(section))",
   "#content > main > div:not(:has(section))",
   "main:not(#content main) section",
@@ -25,7 +27,8 @@ export default function SectionMotion() {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue;
         if (entry.target.getBoundingClientRect().height === 0) continue;
-        entry.target.classList.add("school-section-entered");
+        const style = entry.target.matches("h2, article") ? "school-detail-entered" : "school-section-entered";
+        entry.target.classList.add(style);
         observer.unobserve(entry.target);
       }
     }, { rootMargin: "0px 0px -6% 0px" });
@@ -34,7 +37,7 @@ export default function SectionMotion() {
       const loadingHome = document.querySelector("#content > .knowledge-loader");
       for (const section of document.querySelectorAll(sections)) {
         if (observed.has(section) || section.closest(".knowledge-loader, [role='dialog'], .ue-overlay")) continue;
-        if (loadingHome && section.closest(".video-hero")) continue;
+        if (loadingHome && section.closest("#content")) continue;
         observed.add(section);
         observer.observe(section);
       }

@@ -555,23 +555,22 @@
     .ul-hero, .sp-hero, .fac-hero, .ug-hero, .faq-hero, .uc-hero, .ud-intro
   ) h1,
   .unique-erp :is(.ue-entry-art-content, .ue-entry-panel) h1 {
-    animation: school-heading-enter 480ms cubic-bezier(.2, .75, .3, 1);
+    animation: school-heading-enter 620ms cubic-bezier(.22, .65, .3, 1);
   }
 
   .school-section-entered:not(:focus-within) {
-    animation: school-section-enter 520ms ease-out;
+    animation: school-section-enter 600ms ease-out;
   }
 }
 
 @keyframes school-heading-enter {
   from {
-    opacity: .65;
-    translate: 0 9px;
+    opacity: .5;
+    translate: 0 16px;
+    scale: .975;
   }
-  to {
-    opacity: 1;
-    translate: 0 0;
-  }
+  70% { scale: 1.008; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
 }
 
 /* A short fade keeps each section in normal flow and avoids shifting controls. */
@@ -598,3 +597,14 @@
 .school-chat-panel form { border-top: 1px solid #d9caa6; }
 .school-chat-panel input { flex: 1; min-width: 0; border: 1px solid #bda675; border-radius: .4rem; padding: .45rem; background: white; font-size: 16px; }
 .school-chat-panel form button:disabled { opacity: .55; cursor: default; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .school-detail-entered:not(:focus-within) {
+    animation: school-detail-enter 480ms cubic-bezier(.22, .65, .3, 1);
+  }
+}
+
+@keyframes school-detail-enter {
+  from { opacity: .65; translate: 0 10px; }
+  to { opacity: 1; translate: 0 0; }
+}

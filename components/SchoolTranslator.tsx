@@ -1473,4 +1473,28 @@ Object.assign(schoolHindi,{
  "STAFF": "विद्यालय कर्मचारी"
 });
 
+Object.assign(schoolHindi, {
+  "Parent resources": "अभिभावक संसाधन",
+  "See parent resources": "अभिभावक संसाधन देखें",
+  "Parent services": "अभिभावक सेवाएँ",
+  "Find admissions guidance, school documents and parent services.": "प्रवेश मार्गदर्शन, विद्यालय के दस्तावेज़ और अभिभावक सेवाएँ देखें।",
+  "Admissions and campus visits": "प्रवेश और विद्यालय भ्रमण",
+  "Send an enquiry and confirm available classes, age cut-offs, documents and appointment times with the admissions office.": "पूछताछ भेजें और उपलब्ध कक्षाओं, आयु सीमा, दस्तावेज़ों और मुलाकात के समय की पुष्टि प्रवेश कार्यालय से करें।",
+  "Calendar, books and school documents": "कैलेंडर, पुस्तकें और विद्यालय के दस्तावेज़",
+  "Request the current academic calendar, class book list or school disclosure documents from the school office.": "वर्तमान शैक्षणिक कैलेंडर, कक्षावार पुस्तक सूची या विद्यालय के प्रकटीकरण दस्तावेज़ कार्यालय से माँगें।",
+  "Transfer certificate": "स्थानांतरण प्रमाणपत्र",
+  "Use the existing school portal to look up a transfer certificate. Contact the office for help with your admission or roll number.": "स्थानांतरण प्रमाणपत्र खोजने के लिए विद्यालय का मौजूदा पोर्टल खोलें। प्रवेश या अनुक्रमांक के लिए कार्यालय से सहायता लें।",
+  "Open transfer certificate portal": "स्थानांतरण प्रमाणपत्र पोर्टल खोलें",
+  "School portal help": "विद्यालय पोर्टल सहायता",
+  "Ask the office for login support and access to services available to your account.": "लॉगिन सहायता और आपके खाते में उपलब्ध सेवाओं की जानकारी कार्यालय से लें।",
+  "ADMISSION ENQUIRIES": "प्रवेश संबंधी पूछताछ",
+  "Unique School teaches Nursery to Class 12. Ask the school office which classes are accepting applications, what documents you need and when you can visit.": "यूनिक स्कूल में नर्सरी से कक्षा 12 तक पढ़ाई होती है। आवेदन के लिए खुली कक्षाओं, ज़रूरी दस्तावेज़ों और भ्रमण के समय की जानकारी कार्यालय से लें।",
+  "Smart classrooms and active learning": "स्मार्ट कक्षाएँ और सक्रिय शिक्षण",
+  "Academics at Unique School": "यूनिक स्कूल में पढ़ाई",
+  "Student life at Unique School": "यूनिक स्कूल में विद्यार्थी जीवन",
+  "Sports at Unique School": "यूनिक स्कूल में खेल",
+  "Facilities at Unique School": "यूनिक स्कूल की सुविधाएँ",
+  "Transport Staff": "परिवहन कर्मचारी"
+});
+
 const normalisedHindi = new Map(Object.entries(schoolHindi).map(([en, hi]) => [normaliseSchoolText(en), hi]));
